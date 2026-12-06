@@ -7399,6 +7399,795 @@ constexpr uint16_t Offsets_fr[TextCount * VariantCount] = {
     32018, 32018, 32018, 32035, 32035, 32035, 32091, 32091, 32091, 32104, 32104, 32104, 32118, 32118, 32118, 2487, 2487, 2487, 32135, 32135, 32135, 32141, 32141, 32141,
     32146, 32146, 32146, 32159, 32159, 32159, 32172, 32172, 32172,
 };
+// Lithuanian: 33073 bytes of text.
+constexpr char Text_lt[] =
+    "\000FIKSAVIMAS\000{0} kod\305\263\000{0} RUN re\305\276imui\000Visada \304\257j.\000"
+    "Amplitud\304\227\000Amplitud\304\227 apribota iki formos ribos\000{0} V (maks. {1}) nom.\000"
+    "ANALOGINIS I\305\240D\304\226STYMAS\000Analoginis nulis\000Bode (FRA)\000Centruoti kanalus\000"
+    "Spalvos\000\305\275ymekliai\000Dekoderis\000Rodymas\000I\305\241d\304\227stymas\000"
+    "V\304\227l paruo\305\241ti Single\000Atstatyti poslink\304\257\000"
+    "I\305\241saugoti bang\304\205 CSV.gz\000I\305\241saugoti bang\304\205 RAW.gz\000FFT spektras\000"
+    "FFT nustatymai\000ANALIZ\304\226\000Trigeris 50%\000Visi elementai atstatyti\000Numatytasis\000"
+    "Elementas\000Elementas atstatytas\000\305\240riftas\000Atstatyti visk\304\205\000"
+    "Atstatyti element\304\205\000Schema\000Stilius\000DAC kodai\000AWG: bangos DAC kodai 0-4095\000"
+    "8 bit\305\263 kodai\000AWG: kodai 0-4095 siun\304\215iami kaip modulio baitai 0-255\000"
+    "stiprinimas\000sujungimas\000PWM\000nulis\000Auto\000Klasikinis: laik. nustatymas\000"
+    "Greitas: spust. nustatymas\000Palikti 0 V\000kodas didesnis nei 4095\000"
+    "ma\305\276iau nei 2 kodai\000ma\305\276iau nei 20 kod\305\263\000AWG failas\000"
+    "{0}, {1} t\305\241k.\000failas didesnis nei 64 KiB\000AWG FAILAI\000Eilut\304\227 {0}: {1}\000"
+    "per ilga eilut\304\227\000\304\256kelta {0}: {1} ta\305\241k\305\263\000"
+    "\304\256keliama {0}...\000bangos atmintis u\305\276imta\000daugiau nei 1024 kodai\000"
+    "daugiau nei 255 kodai\000N\304\227ra: \304\257kelti per MENU\000ne kodas 0-4095\000"
+    "Ne\304\257kelta: {0}\000ne tekstinis failas\000USB duomenys, {0} t\305\241k.\000Atgal\000"
+    "Visas \304\257ra\305\241as (kiekvienas ta\305\241kas)\000Ekranas (matomas langas, greitai)\000"
+    "KRV\000Piktograma\000Procentai\000Voltai\000Mygtukai\000Skal\304\227\000Da\305\276nis\000"
+    "Matavimai\000Per\305\276i\305\253ra\000Rodmuo\000Banga\000vir\305\241 Nyquist\000alias\000"
+    "ties {0}\000Vidurkinimai\000Pralaidumo juosta\000{0} stiprinimas\000f0 {0} stiprinimas\000"
+    "{0} {1}\000CH1 nukirsta\000CH1 nuk.\000CH2 nukirsta\000CH2 nuk.\000"
+    "FRA CSV AT\305\240AUKTAS: I\305\240JUNGIMAS\000Bode CSV nei\305\241saugotas: {0}\000"
+    "Bode CSV i\305\241saugotas: {0}\000Savas auk\305\241tas kodas\000Savas \305\276emas kodas\000"
+    "-3 dB auk\305\241tas\000-3 dB \305\276emas\000Baigta\000\305\275adinimas\000"
+    "\305\275adinimas {0}: sinusas, DAC kodai {1}-{2}\000GEN: {0}\000"
+    "\305\275adinimas i\305\241 GEN: sinusas, {0} lygis\000\305\275adinimas: sinusas, {0} lygis\000"
+    "\305\275adinimas i\305\241 GEN: sinusas, {0} (modulio nominali)\000{0}: {1}/{2} tinkami\000"
+    "{0} {1}/{2}, {3} tinkami\000Klaida\000per ma\305\276ai cikl\305\263\000"
+    "ma\305\276ai cikl\305\263\000ma\305\276. cikl.\000ma\305\276iau vidurkinim\305\263\000"
+    "I\305\241 GEN\000Stiprinimas\000Stiprinimo atsarga\000stiprinimas dB\000faz\304\227 {0}\000"
+    "nepilnas \304\257ra\305\241as\000trump. \304\257r.\000#{0} netinkamas: {1}\000"
+    "\305\276emas CH2\000Matuojamas pirmas ta\305\241kas\000n\304\227ra \304\257ra\305\241o\000"
+    "be \304\257r.\000N\304\227ra ta\305\241k\305\263: F1 Paleisti\000n\304\227ra CH1 atskaitos\000"
+    "n\304\227ra CH1 atsk.\000be atsk.\000Dar nevykdyta: F1 Paleisti\000n\304\227ra tono\000"
+    "\304\256duba\000\304\256dubos plotis\000\304\257duba\000dal. vid.\000Pikas\000pikas\000"
+    "Faz\304\227\000Faz\304\227s atsarga\000Grafikas\000#{0}  {1}  netinkamas: {2}\000"
+    "#{0}  {1}  {2} dB  faz\304\227 {3}  \305\276emas CH2\000Ta\305\241k\305\263/dekadai\000"
+    "Rezultatai\000Atsargos: ma\305\276iausia; -- jei n\304\227 viena netinka\000"
+    "-3 dB: abiej\305\263 pusi\305\263 pralaidumo juosta nuo \304\257dubos\000"
+    "-3 dB: artimiausi abiejose piko pus\304\227se\000, vid. {0}\000"
+    "Vykdyta {0}-{1}, {2}/dek., nusistov. {3} ms\000Paleisti skleidim\304\205\000"
+    "I\305\241saugoti CSV\000Nusistov\304\227jimas\000Rodyti grafik\304\205\000Prad\305\276ia\000"
+    "Pabaiga\000Stop\000Skleidimas {0}/{1}\000Stiprinimas dB\000Faz\304\227 {0}\000nekalibruota\000"
+    "be kal.\000360 MHz paleidimas nepatvirtintas; aktyvus 200 MHz\000"
+    "360 MHz paleidimas nepatvirtintas; darbo re\305\276imas 200 MHz\000"
+    "360 MHz nepaleista: paleidimo apsauga neprieinama; aktyvus 200 MHz\000"
+    "Kalibravimo diskas neprieinamas\000Nepavyko i\305\241saugoti netinkamo stiprinimo JSON\000"
+    "Nepavyko i\305\241saugoti netinkamo aparatinio nulio JSON\000"
+    "Nepavyko i\305\241saugoti netinkamo sujungimo JSON\000"
+    "Nepavyko i\305\241saugoti netinkamo nulio JSON\000Nepavyko nuskaityti stiprinimo JSON\000"
+    "Nepavyko nuskaityti aparatinio nulio JSON\000Nepavyko nuskaityti sujungimo JSON\000"
+    "Nepavyko nuskaityti oscilografo nulio JSON\000Nepavyko i\305\241saugoti stiprinimo JSON\000"
+    "Nepavyko i\305\241saugoti aparatinio nulio JSON\000Nepavyko i\305\241saugoti sujungimo JSON\000"
+    "Nepavyko i\305\241saugoti oscilografo nulio JSON\000"
+    "Stiprinimas \304\257keltas; failo atk\305\253rimas nepavyko\000"
+    "Aparatinis nulis \304\257keltas; failo atk\305\253rimas nepavyko\000"
+    "Sujungimas \304\257keltas; failo atk\305\253rimas nepavyko\000Netinkama stiprinimo pataisa\000"
+    "Netinkamas aparatinis nulis\000Netinkamas sujungimo poslinkis\000Netinkama nulio pataisa\000"
+    "Nulis \304\257keltas; failo atk\305\253rimas nepavyko\000"
+    "Kalibravimo JSON archyvuotas (*.bad):{0}\000Kalibravimas\000{0}: {1}\000At\305\241aukti\000"
+    "U\305\276fiksuota\000Analiz\304\227\000\305\275ymeklis\000I\305\241\304\227jimas\000Param.\000"
+    "Pozicija\000Kil./krit.\000AWG\000Netinkama\000Teig. sin.\000Trigeris\000Mastelis {0}\000"
+    "CH1 paskutinis \304\257jungtas kanalas\000CH2 paskutinis \304\257jungtas kanalas\000Kanalas\000"
+    "CH{0} i\305\241j.\000I\305\241j., CH{0} {1} t\305\241k.\000\304\256j., {0} t\305\241k.\000"
+    "CH{0} rodmuo {1}\000CH2 (\304\257\304\227jimas 1)\000CH1 (\304\257\304\227jimas 2)\000"
+    "KANALAS\000Kodai 0-4095 kaip 8 bit\305\263\000Spalva\000Gintarin\304\227\000Juoda\000"
+    "M\304\227lyna\000\305\275alia\000Raudona\000\305\275ydra\000Grafitin\304\227\000Pilka\000"
+    "Tamsiai m\304\227lyna\000Oran\305\276in\304\227\000Popierin\304\227\000Sidabrin\304\227\000"
+    "Dangaus\000Violetin\304\227\000Balta\000Geltona\000SPALVOS\000Prieigos ta\305\241kas\000"
+    "Prid\304\227ti simbol\304\257\000IPv4 adresas\000AP slapta\305\276odis\000Min. kliento RSSI\000"
+    "BLE PIN\000BLE RSSI\000Bluetooth LE\000Simbolis\000{0} simb.\000Jungtis\000Jungiamasi\000"
+    "Trinti paskutin\304\257\000K\305\253r\304\227jo re\305\276imas\000"
+    "Ie\305\241koti Wi-Fi tinkl\305\263\000Tinklas\000{0} {1} dBm\000Niekada\000Neatsako\000"
+    "Neprisijung\304\231s\000Atviras\000Maitinimas\000Apsaugotas\000Vidutinis\000Geras\000"
+    "{0} dBm ({1})\000Silpnas\000Miegoti neveikiant\000Paleid\305\276iama\000Klientas\000Stabdoma\000"
+    "SWD\000Sinchronizuoti laik\304\205\000Wi-Fi si\305\263stuvo galia\000Nesinchronizuota\000"
+    "Atnaujinti ESP\000UTC\000Laukiama fiksavimo\000Wi-Fi re\305\276imas\000Wi-Fi SCPI\000"
+    "Wi-Fi RSSI\000Belaidis SWD\000I\305\241jungti\000I\305\240JUNGTI?\000Atidaryti Recovery\000"
+    "ATIDARYTI RECOVERY?\000I\305\241saugoti ir perkrauti\000PERKRAUTI PRIETAIS\304\204?\000"
+    "Didelis kontrastas\000Tema\000Auto (HD/pikai)\000Vidurkinimas\000"
+    "CH{0} ma\305\276iau nei 5 kHz\000Fiksuoti CH{0} atskait\304\205\000"
+    "I\305\241valyti istorij\304\205 ir atskait\304\205\000Takto korekcija\000"
+    "Da\305\276nio skaitiklis\000Vidurkinami rodmenys\000De\305\241imtain\304\227s\000Skaitiklis\000"
+    "\305\275ymeklio A da\305\276nis\000\305\275ymeklio a lygis\000\305\275ymeklio A laikas\000"
+    "\305\275ymeklio B da\305\276nis\000\305\275ymeklio b lygis\000\305\275ymeklio B laikas\000"
+    "dBFS\000CH{0} skaitm. stiprinimas\000CH{0} skaitm. poslinkis\000Gaubtin\304\227\000FFT\000"
+    "FFT vidurkinimai\000FFT pilnu da\305\276niu\000FFT be DC\000FFT skal\304\227\000"
+    "FFT \305\241altinis\000THD\000FFT langas\000Da\305\276nio \305\276ymekliai\000Vartai\000"
+    "\305\240vyt\304\227jimas\000Tinklelis\000A\305\241ys\000Tinklelio ry\305\241kumas\000Pilnas\000"
+    "Pagrindinis\000N\304\227ra\000HD vidurkis\000Istorija\000Begalinis\000Interpoliacija\000"
+    "CH{0} invertuotas\000Lygio \305\276ymekliai\000Tiesin\304\227\000MATH ry\305\241ys\000"
+    "Front\305\263 nesuskai\304\215iuota\000N\304\227ra signalo\000I\305\241j. (tankis {0} s)\000"
+    "Horizontali pozicija\000Pikai\000Pik\305\263 i\305\241laikymas\000I\305\241laikymas\000"
+    "Ta\305\241kai\000Pa\305\241alinti DC\000\304\256ra\305\241o atvaizdavimas\000Atskaitos\000"
+    "Skyrius\000Sinc\000Splainas\000Kvadratinis tinklelis\000Laiko \305\276ymekliai\000"
+    "Laikiniai frontai\000Kreiv\304\227\000Kreiv\304\227s f (~)\000Vektoriai\000Vaizdas\000"
+    "CH{0} matomas\000\304\256tampos \305\276ymekliai\000Mastelis\000FPS\000n\304\227ra signalo\000"
+    "Diskretizavimo da\305\276nis\000Ry\305\241ys\000"
+    "NEPAVYKO PATIKRINTI DEKODAVIMO FAILO PAVADINIMO\000NEPAVYKO PATIKRINTI FRA FAILO PAVADINIMO\000"
+    "NEPAVYKO SUKURTI DEKODAVIMO APLANKO\000NEPAVYKO SUKURTI DEKODAVIMO FAILO\000"
+    "NEPAVYKO SUKURTI FRA APLANKO\000NEPAVYKO SUKURTI FRA FAILO\000DEKODAVIMO CSV U\305\275IMTAS\000"
+    "DEKODAVIMO CSV AT\305\240AUKTAS\000DEKODAVIMO CSV: DISKAS PILNAS\000"
+    "DEKODAVIMO CSV U\305\275BAIGIMO KLAIDA\000DEKODAVIMO CSV SINCHRONIZAVIMO KLAIDA\000"
+    "DEKODAVIMO CSV RA\305\240YMO KLAIDA\000"
+    "PASIEKTA DEKODAVIMO FAIL\305\262 PAVADINIM\305\262 RIBA\000FRA CSV AT\305\240AUKTAS\000"
+    "FRA CSV: DISKAS PILNAS\000FRA CSV U\305\275BAIGIMO KLAIDA\000FRA CSV: NETINKAMAS VYKDYMAS\000"
+    "FRA CSV EILUT\304\226 PER ILGA\000FRA CSV: N\304\226RA TA\305\240K\305\262\000"
+    "FRA CSV SINCHRONIZAVIMO KLAIDA\000FRA CSV RA\305\240YMO KLAIDA\000"
+    "PASIEKTA FRA FAIL\305\262 PAVADINIM\305\262 RIBA\000TR\305\252KSTA LAISVOS VIETOS\000"
+    "ATMINTIS NEPRIEINAMA\000Da\305\276nis A\000Da\305\276nis B\000Da\305\276nis+lygis\000Lygis\000"
+    "Lygis a\000Lygis b\000Laikas\000Laikas A\000Laikas B\000Laikas+lygis\000Sava RGB\000"
+    "DAC kodai 0-4095\000DAC maks\000DAC min\000"
+    "{0} {1} bd pritaikyta ({2} ger\305\263, {3} blog\305\263)\000"
+    "Bito laikas u\305\276 rib\305\263 esant \305\241iam Fs\000at\305\241aukta\000"
+    "\305\240altinio kanalas i\305\241jungtas ar ne\304\257ra\305\241ytas\000"
+    "\305\240altinio ry\305\241ys AC: nustatykite DC CH1 ir CH2\000"
+    "Dekoduotas CSV u\305\276imtas: vyksta eksportas\000"
+    "DEKODAVIMO CSV AT\305\240AUKTAS: I\305\240JUNGIMAS\000dekoduojama\000"
+    "Dekoduojamas \304\257ra\305\241as...\000DETAL\304\226S  Up/Down slinkti  MENU/F4 atgal\000"
+    "{0} \304\257v. #{1}\000Pirma HOLD\000matuojama {0}%\000MENU: matuoti\000"
+    "\305\240iame \304\257ra\305\241e n\304\227ra \304\257vyki\305\263\000n\304\227ra rezultato\000"
+    "\305\240altinis nekalibruotas: n\304\227ra slenks\304\215io\000"
+    "n\304\227ra patikimo grei\304\215io\000n\304\227ra: {0}\000"
+    "N\304\227ra pilno dekodavimo i\305\241saugoti\012{0}\000"
+    "Dekoderis i\305\241j.: n\304\227ra k\304\205 i\305\241saugoti\000"
+    "Dekodavimo rezultatas neperskaitomas: nei\305\241saugota\000"
+    "Saugomas CSV: {0} {1} \304\257v., \304\257ra\305\241as {2}\000"
+    "Slenkstis u\305\276 \305\241altinio diapazono\000\305\240i firmware to nedekoduoja\000"
+    "Padalinta\000Banga+\305\276ym.\000Laukiama \304\257ra\305\241o\000Po pauz\304\227s\000"
+    "Auto ({0} %, min {1} V)\000Auto ({0} % svyravimo)\000Bodai\000Bit\305\263 tvarka\000"
+    "Bit\305\263 greitis\000Kontrolin\304\227 suma\000Klasikinis\000Duomen\305\263 bitai\000"
+    "Duomenys\000Aptikti bodus\000Data+ CH1 - Data- CH2\000I\305\241pl\304\227stinis\000"
+    "FD duomen\305\263 greitis\000FD duomen\305\263 SP\000Histerez\304\227\000Histerez\304\227 mV\000"
+    "ID {0} baitai\000ID ilgis\000\305\275emas (invertuotas)\000Ramyb\304\227s lygis\000"
+    "Invertuotas (ramyb\304\227 \305\276ema)\000{0} linija\000Gyvai\000"
+    "Gyvai dar neprieinama: Pilnas\000Gyvai (neprieinama)\000LSB pirmas\000Rankinis (mV)\000"
+    "Rankin\304\227 prad\305\276ia\000Min. impulsas\000MSB pirmas\000"
+    "Normalus (ramyb\304\227 auk\305\241ta)\000"
+    "Klasikinis ir ISO CAN FD pagal FDF; duomen\305\263 greitis po BRS\000"
+    "250 kbaud 8N2; BREAK >= 88 us, MAB >= 8 us\000Dekoderis i\305\241j.: oscilografas kaip yra\000"
+    "DC ry\305\241ys; neigiama ramyb\304\227, slenkstis apie 0 V\000"
+    "CH1 Data+, CH2 Data-, abu DC; ramyb\304\227je CH1 > CH2\000"
+    "SPI be CS: \305\276od\305\276iai pagal pauzes arba rankin\304\231 prad\305\276i\304\205\000"
+    "Bodai: Up/Down standartiniai, Left/Right tiksliai\000"
+    "Dekoduoja vis\304\205 rodom\304\205 \304\257ra\305\241\304\205\000Lyginumas\000Lyginis\000"
+    "Mark\000Nelyginis\000Space\000Pauz\304\227\000ta\305\241kas {0}\000Imtuvo RO ant CH1/CH2\000"
+    "RXD ant {0}\000\304\226mimo ta\305\241kas\000SCLK / duomenys\000SCLK CH{0}, duomenys CH{1}\000"
+    "SDA / SCL\000SDA CH{0}, SCL CH{1}\000SPI re\305\276imas\000Prad\305\276ios ta\305\241kas\000"
+    "Stop bitai\000{0} slenk.\000{0} slenk. {1}\000DEKODERIS\000Atnaujinimas\000"
+    "Banga + \305\276ym\304\227s\000Tik dekoderis\000\305\275od\305\276io bitai\000"
+    "\305\275od\305\276io prad\305\276ia\000Didesnis diskretizavimo da\305\276nis\000"
+    "Ilgesnis \304\257ra\305\241as\000Gilioji atmintis\000Tankis\000Tankio spalva\000"
+    "Tankio trukm\304\227\000Mono\000x1000 skai\304\215i\305\263\000"
+    "SKAITMENINIS I\305\240D\304\226STYMAS\000I\305\241jungta\000funkcijos\000"
+    "grup\304\227s mygtuko\000mygtuko\000diapazono\000Multimetras nepatvirtino {0} komandos\000"
+    "Gamyklinis: DAC <1kHz\000{0}, dabar {1}\000Visada PWM\000U\305\276pildymas\000\304\256jungta\000"
+    "IBM\000Segmentinis\000Gamyklinis\000Laukas\000Da\305\276nis apribotas iki formos maksimumo\000"
+    "Juodra\305\241tis\000{0} (maks. {1})\000DA\305\275NIS\000I\305\241 skaitiklio\000Talpa\000"
+    "Grandin\304\227s tikrinimas\000AC srov\304\227\000DC srov\304\227\000Diodas\000"
+    "Diodas + garsas\000AC miliamperai\000DC miliamperai\000AC milivoltai\000DC milivoltai\000"
+    "Var\305\276a\000Termopora\000AC \304\257tampa\000DC \304\257tampa\000"
+    "Paduokite etalon\304\205 \304\257 zondo gal\304\205\000"
+    "Paduokite {0} \304\257 CH{1} zond\304\205\000ADC riboje\000Stiprinimo kalibravimas\000"
+    "STIPRINIMO KALIBRAVIMAS\000Langelis\000PRIJUNKITE CH{0} ZOND\304\204 PRIE GND\000Pataisa\000"
+    "nepavyko: zondo lygis u\305\276 nulio rib\305\263\000"
+    "nepavyko: pataisa u\305\276 0.8..1.25 rib\305\263\000"
+    "nepavyko: etalono intervalas ne 40..110 kod\305\263\000"
+    "nepavyko: \304\257\304\227jimas ADC riboje\000nepavyko: etalonas ne to \305\276enklo\000"
+    "nepavyko: intervalas ma\305\276esnis nei 40 kod\305\263\000"
+    "nepavyko: \304\257\304\227jimas nestabilus\000\304\256\305\276eminimas\000"
+    "\304\256\304\227jimas\000Laikykite zondo gal\304\205 ant GND\000"
+    "Laikykite etalon\304\205 ant zondo galo\000SUDERINTI KANAL\305\262 STIPRINIM\304\204\000"
+    "I\305\241matuotas intervalas\000N\304\227ra gamyklinio mastelio\000n\304\227ra\000"
+    "{0} (dabar {1})\000U\305\276 nulio rib\305\263\000{0} {1}%\000"
+    "{0}:{1} (\304\257\304\227jimas CH{2})\000Etalonas paduotas\000Etalonin\304\227 \304\257tampa\000"
+    "Atjunkite signal\304\205 ir prilieskite zond\304\205 prie GND\000"
+    "Pakartoti \304\257\305\276eminim\304\205\000"
+    "I\305\241saugokite arba at\305\241aukite rezultat\304\205\000"
+    "{0} kod\305\263 (daugiau nei 110)\000{0} kod\305\263 (ma\305\276iau nei 40)\000"
+    "\305\275ingsnis\000CH{0} \304\257\305\276eminimas\000CH{0} etalonas\000"
+    "CH{0} pakartoti \304\257\305\276eminim\304\205\000CH{0} per\305\276i\305\253ra\000"
+    "CH{0} laukia etalono\000Nestabilus\000Pritaikyta {0}\000"
+    "Pritaikyta {0}, {1} t\305\241k. su {2}\000"
+    "Generatorius i\305\241j.: da\305\276nis vir\305\241ija \305\241io takto DAC rib\304\205\000"
+    "Generatorius sustabdytas: DMA perdavimo klaida\000"
+    "Generatorius sustabdytas: DAC duomen\305\263 tr\305\253kumas\000Fiksuotas\000"
+    "GENERATORIAUS I\305\240D\304\226STYMAS\000NEPATVIRTINTA\000GEN {0}\000"
+    "GEN {0} {1}, ADC maks. /2\000GEN {0} {1}\000GEN \304\257j.\000I\305\240\304\226JIMO KLAIDA\000"
+    "{0} t\305\241k.\000PER\305\275I\305\252RA\000PASIKARTOJIMO DA\305\275NIS\000SIUN\304\214IAMA\000"
+    "NUSTATYTI DA\305\275N\304\256\000Aparatinis nulis\000"
+    "Abu oscilografo \304\257\304\227jimai turi b\305\253ti \304\257\305\276eminti\000"
+    "APARATINIS NULIS\000"
+    "Nulis: \304\257\304\227jimai \304\257\305\276eminti. Stiprinimas: DC etalonas\000"
+    "Voltai zondo gale, santykis vien\304\205 kart\304\205\000"
+    "HIGH ADC poslinkis, nauji CH1 \304\257ra\305\241ai\000"
+    "USB duomenys tik ties 200 MHz, be perkrovimo\000"
+    "USB / aktyvus i\305\241\304\227jimas neleid\305\276ia i\305\241sijungti\000"
+    "AUTO ir F2/F4 laikymas oscilografo ekrane\000U\305\276delsimas\000U\305\276delstas\000"
+    "{0} skaitm.\000Min. rodmen\305\263\000Auto HOLD praleid\305\276ia beveik nulinius V/A/F\000"
+    "HOLD: atgalinis skai\304\215iavimas, tada vienas rodmuo\000HOLD: rodmuo paspaudimo metu\000"
+    "HOLD: laukia vieno stabilaus rodmens\000Atnaujinimo slenkstis\000Hold\000Stabilus\000"
+    "Stabilumo juosta\000Stabilumo laikas\000HOLD\000Nulio slenkstis\000VAIZDAS\000{0}, aktyvus\000"
+    "{0}, aktyvus nekalibr.\000Auto: CH1, 10/25 ns\000Auto: gamyklin\304\227s taisykl\304\227s\000"
+    "Sujungimo poslinkis at\305\241auktas\000Nepavyko i\305\241saugoti sujungimo poslinkio\000"
+    "\304\256\304\227jimas ADC riboje: \304\257\305\276eminkite CH1, nei\305\241saugota\000"
+    "Sujungimo poslinkis nutrauktas: nei\305\241saugota\000"
+    "N\304\227ra \304\257ra\305\241\305\263: sujungimo poslinkis nei\305\241saugotas\000"
+    "\304\256\304\227jimas netylus ({0} kod\305\263): \304\257\305\276eminkite CH1\000"
+    "Sujungimo poslinkis {0} i\305\241saugotas ({1} MHz)\000\304\256j.: tik CH1\000"
+    "Sujungimo poslinkis u\305\276 rib\305\263: nei\305\241saugota\000CH2 \304\257j.\000GEN DAC\000"
+    "Roll\000darbo re\305\276imas\000bandymas\000{0}, laukia: {1}\000Invertuoti\000Realiu laiku\000"
+    "MCU realiu laiku\000MCU paleid\305\276iant\000Nustatyti \302\260C\000Paleid\305\276iant\000"
+    "{0} --\000{0} {1} \302\260C\000Pozicija {0}\000I\305\240D\304\226STYMAS\000Savas\000"
+    "Savas DAC {0}-{1}\000DAC {0}-{1}, gamyklin\304\227 \305\276yma {2}V\000Specialus\000"
+    "Auk\305\241tas\000\305\275emas\000Amplitud\304\227 {0} V, modulio nominali\000"
+    "PWM loginis lygis, gamyklin\304\227 \305\276yma {0}V\000U\305\276rakinta\000{0} blog.\000"
+    "Trukm\304\227\000trukm\304\227\000klaida\000rankiniu b\305\253du\000re\305\276imo keitimas\000"
+    "baigta\000i\305\241jungimas\000atmintis pilna\000\304\256vertis\000\304\256vykis\000"
+    "\304\256vykio juosta\000Intervalas\000"
+    "\304\256ra\305\241as kaskart, kai rodmuo i\305\241eina i\305\241 juostos\000"
+    "Eilut\304\227 kas interval\304\205: min, max, vid.\000"
+    "\304\256ra\305\241oma: pakeitimai galios kitai sesijai\000REC {0}\000{0} \304\257r.\000"
+    "{0} eil., {1} KB\000I\305\241saugotos sesijos\000Saugoma sesija\000Saugoma {0}\000"
+    "Prad\304\227ti sesij\304\205\000Baigti sesij\304\205\000{0} {1}  {2}  {3}\000"
+    "Per ilga: daugiausia {0} eil.\000nebaigta\000Iki {0} KB\000Rankinis\000"
+    "Abu zondai ant vienos stabilios sta\304\215iakamp\304\227s\000Pataisyti\000"
+    "Front\305\263 skirtumas CH1/CH2\000Pirmas kartas\000Aproksimacija {0}/{1}\000"
+    "Plok\305\241tumos nelygios: kompensuokite zondus\000"
+    "Pataisa u\305\276 0.8..1.25 rib\305\263: tikrinkite zondus\000"
+    "Laikykite abu zondus ant \305\241altinio\000Matuoti\000Matuoti i\305\241 naujo\000"
+    "Ekrane reikia sta\304\215iakamp\304\227s su pilnomis plok\305\241tumomis\000"
+    "N\304\227ra naujo \304\257ra\305\241o: RUN\000Kartas {0} {1}%\000Zondai CH1/CH2\000"
+    "Zondai skiriasi\000Zondai sukeisti\000Zond\305\263 santykis atskirtas\000Etalonas\000"
+    "Etalono da\305\276nis\000Skyra\000\304\256\304\227jimas ADC riboje: didinkite V/div\000"
+    "I\305\241saugokite arba sukeiskite zondus jiems atmesti\000"
+    "Nustatymai pasikeit\304\227: matuokite i\305\241 naujo\000Sinuso paklaida / riba\000"
+    "Ma\305\276iau nei 60 kod\305\263: ma\305\276inkite V/div\000Intervalas CH1/CH2\000"
+    "Sukeisti zondus\000Sukeitimui reikia vienod\305\263 zond\305\263 santyki\305\263\000"
+    "Sukeiskite zondus, abu ant \305\241altinio\000CH{0} pagal CH{1}\000AC RMS\000"
+    "Amplitud\304\227 (vir\305\241us - apa\304\215ia)\000Apa\304\215ia (patikimas \305\276emas)\000"
+    "Aparatinis da\305\276nis / FCNT\000Maksimumas\000Vidurkis\000Minimumas\000Matuoti per\000"
+    "Nuo piko iki piko\000Periodas\000Impulsai (kylantys frontai)\000RMS\000"
+    "Vir\305\241us (patikimas auk\305\241tas)\000MATAVIMAS\000MATAVIMAI\000Matuojama...\000"
+    "Analoginis\000Juostin\304\227 diagrama\000Juostos skal\304\227s vienetas\000Pagrindo spalvos\000"
+    "Pagrindo skaitmenys\000CSV \305\276urnalas\000NETINKAMAS\000Sand\305\253ros \305\241altinis\000"
+    "GYVAI\000Rankin\304\227 sand\305\253ra\000Matavimas\000N\304\226RA REIK\305\240M\304\226S\000"
+    "PERKROVA\000Diapazonas {0}\000Diapazonas\000Diapazonas neprieinamas\000Santykinis\000"
+    "REL atskaita: valdiklis\000REL atskaita {0}\000Nunulinti statistik\304\205\000"
+    "Nuoseklus 115200\000Sesijos \305\276urnalas\000PASEN\304\230S\000Statistika\000"
+    "Temp. vienetai\000Termoporos tipas\000Tendencija\000Laukiama\000"
+    "Trigerio lygis ir prie\305\241sinchronizacija 50%\000"
+    "50% reikia u\305\276baigto kanalo \304\257ra\305\241o\000"
+    "Prie\305\241sinchronizacija 50%; lygiui reikia \304\257ra\305\241o\000{0} min (sena)\000"
+    "Re\305\276imas\000Daugiau \342\206\223\000360 MHz nepaleista: paleidimo apsauga neprieinama\000"
+    "Failas atidarytas per USB\000Visi\000U\305\276imtos visos keturios profili\305\263 vietos\000"
+    "Bet kokia DC \304\257tampa \304\257\304\227jime laikoma poslinkiu\000"
+    "Paduokite pra\305\241om\304\205 sinus\304\205 \304\257 CH1\000Auto at\305\241auktas\000"
+    "Auto: nepavyko pritaikyti fiksavimo\000Auto reikia gamyklinio kalibravimo\000"
+    "Auto: n\304\227ra signalo\000"
+    "Auto: n\304\227ra stabilaus \304\257ra\305\241o / baig\304\227si laikas\000"
+    "Automatinis nustatymas...\000Automatinis nustatymas baigtas\000"
+    "Auto: signalas u\305\276 diapazono\000AWG atmint\304\257 naudoja USB\000"
+    "Blogi nustatymai archyvuoti; atkurta atsargin\304\227 kopija\000"
+    "Blogi nustatymai archyvuoti; \304\257ra\305\241yti numatytieji\000"
+    "Bloga tema archyvuota; atkurta numatytoji\000"
+    "Bloga tema archyvuota; atkurta ankstesn\304\227 kopija\000Bode\000Bode: saugomas CSV\000"
+    "Bode: negalima prad\304\227ti\000Bode u\305\276darytas: atkuriamas GEN\000"
+    "Bode u\305\276darytas, oscilografas atkurtas\000BODE (FRA)\000Bode: GEN amplitud\304\227 0 V\000"
+    "Bode: GEN nepatvirtino atk\305\253rimo: patikrinkite GEN\000"
+    "Bode: prietaisas u\305\276imtas, atkuriama\000Bode \304\257junkite CH1 ir CH2\000"
+    "Bode i\305\241junkite CH1 sujungim\304\205\000"
+    "Pirma spauskite RUN: Bode reikia veikian\304\215io fiksavimo\000"
+    "Bode reikia oscilografo (ne nuotolinio)\000Bode: i\305\241sijungiant CSV nesaugomas\000"
+    "Bode: n\304\227ra baigt\305\263 duomen\305\263 i\305\241saugoti\000"
+    "Bode: atk\305\253rimas atmestas: patikrinkite GEN ir oscilograf\304\205\000"
+    "Bode: saugomas CSV...\000Bode: saugomas CSV, kitas skleidimas po jo\000"
+    "Bode: Stop turi b\305\253ti didesnis u\305\276 Start\000"
+    "Bode sustabdytas: fiksavimas atmestas\000"
+    "Bode sustabdytas: generatorius nepatvirtino da\305\276nio\000"
+    "Bode sustabdytas: generatorius atmet\304\227 da\305\276n\304\257\000"
+    "Bode sustabdytas: USB nuotolinis\000"
+    "Bode sustabdytas: pasikartojantis DAC duomen\305\263 tr\305\253kumas\000"
+    "Bode sustabdytas: fiksavim\304\205 per\304\227m\304\227 kitas\000"
+    "Bode: \305\276adinimo kodai netinkami\000Bode: laukiama paskutinio skleidimo atk\305\253rimo\000"
+    "Abu kanalai \304\257j., vienodas V/div, DC\000Pirma kalibruokite sujungimo poslink\304\257\000"
+    "Kalibravimas nepavyko\000Kalibravimo JSON pataisytas\000"
+    "Kalibravimas \304\257keltas naujiems \304\257ra\305\241ams\000"
+    "Nepavyko paruo\305\241ti vienkartinio fiksavimo\000Dabar negalima keisti sujungimo\000"
+    "NEPAVYKO PATIKRINTI NUOTRAUKOS PAVADINIMO\000Nepavyko u\305\276daryti vaizdo\000"
+    "NEPAVYKO SUKURTI NUMATYTOSIOS TEMOS JSON\000Nepavyko sukurti /openosc/AWG\000"
+    "NEPAVYKO SUKURTI NUOTRAUKOS FAILO\000NEPAVYKO SUKURTI EKRANO NUOTRAUK\305\262 APLANKO\000"
+    "Nepavyko i\305\241trinti sesijos\000Nepavyko \304\257jungti i\305\241\304\227jimo\000"
+    "Nepavyko \304\257kelti kalibravimo JSON\000Nepavyko atidaryti failo\000"
+    "Nepavyko atidaryti vaizdo\000Nepavyko atidaryti sesijos\000Nepavyko atidaryti sesijos failo\000"
+    "NEPAVYKO I\305\240SAUGOTI NETINKAM\305\262 NUSTATYM\305\262\000"
+    "NEPAVYKO I\305\240SAUGOTI NETINKAMOS TEMOS\000Nepavyko nuskaityti /openosc/AWG\000"
+    "NEPAVYKO NUSKAITYTI NUSTATYM\305\262 JSON\000Nepavyko nuskaityti LOGS aplanko\000"
+    "NEPAVYKO NUSKAITYTI TEMOS JSON\000NEPAVYKO NUSKAITYTI TEMOS I\305\240TEKLI\305\262\000"
+    "Negalima i\305\241laikyti HOLD kadro: atlaisvinkite USB bang\304\205\000"
+    "Negalima paleisti: \304\257ra\305\241as naudojamas\000NEPAVYKO I\305\240SAUGOTI EKRANO JSON\000"
+    "Nepavyko i\305\241saugoti profilio. Bandykite dar.\000"
+    "NEPAVYKO I\305\240SAUGOTI NUSTATYM\305\262 JSON\000"
+    "Nepavyko i\305\241saugoti nulio pasirinkimo; nepakeista\000"
+    "Nepavyko prad\304\227ti CSV \305\276urnalo\000Nepavyko prad\304\227ti sesijos\000"
+    "Nepavyko prad\304\227ti bangos \304\257ra\305\241ymo\000Nepavyko sustabdyti generatoriaus\000"
+    "Nepavyko perjungti matavimo aparatin\304\227s dalies\000Fiksavimo da\305\276nis\000"
+    "Fiksavimo nustatymai pasikeit\304\227. Prad\304\227kite i\305\241 naujo.\000"
+    "Trigerio centravimui reikia Y-T\000"
+    "CH1: DUT \304\257\304\227jimas, CH2: DUT i\305\241\304\227jimas\000"
+    "CH1 atskaitin\304\227 banga u\305\276fiksuota\000"
+    "CH2 atskaitin\304\227 banga u\305\276fiksuota\000"
+    "Patikrinkite generatoriaus da\305\276n\304\257.\000"
+    "Patikrinkite sinuso lyg\304\257 ir da\305\276n\304\257.\000"
+    "Tikrina CH1/CH2 visuose diapazonuose\000"
+    "Pasirinkite ir prid\304\227kite kiekvien\304\205 simbol\304\257\000"
+    "I\305\240TRINTI EKRANO NUOTRAUKAS?\000I\305\240TRINTI BANG\305\262 \304\256RA\305\240US?\000"
+    "Taktas nesisinchronizavo; gr\304\257\305\276ta \304\257 200 MHz\000"
+    "Taktas nesisinchronizavo; gr\304\205\305\276intas ankstesnis re\305\276imas\000"
+    "Takto gedimas: veikia su HSI, perkraukite\000Modulis miega\000"
+    "Modulis u\305\276migo d\304\227l neveikimo\000"
+    "Klientui nustatyti pasirinkite Ie\305\241koti Wi-Fi tinkl\305\263\000"
+    "Modulio komanda neprieinama\000Modulio DMA klaida\000"
+    "Modulio ry\305\241io atlaisvinimas nepatvirtintas\000"
+    "Baig\304\227si modulio ry\305\241io laikas\000Modulis i\305\241j.\000"
+    "Modulio kontaktai ar taktas neprieinami\000"
+    "Belaidis modulis atmet\304\227 u\305\276klaus\304\205\000Belaidis modulis nepatvirtino miego\000"
+    "CSV \305\276urnalo klaida\000\305\275ymekliams reikia Y-T arba FFT vaizdo\000I\305\241trinti\000"
+    "I\305\241trinti visas ekrano nuotraukas\000"
+    "I\305\241trinti visus bang\305\263 \304\257ra\305\241us\000"
+    "I\305\241trinti pasirinkt\304\205 vaizd\304\205\000"
+    "I\305\241trinti pasirinkt\304\205 sesij\304\205\000"
+    "I\305\241trinti pasirinkt\304\205 bang\304\205\000"
+    "I\305\240TRINTI \305\240\304\256 VAIZD\304\204?\000"
+    "I\305\240TRINTI \305\240I\304\204 SESIJ\304\204?\000"
+    "I\305\240TRINTI \305\240I\304\204 BANG\304\204?\000"
+    "Bod\305\263 aptikimas: patikrinkite \305\241altin\304\257 ir mastel\304\257\000"
+    "Bod\305\263 aptikimas: dekoderis u\305\276imtas\000"
+    "Bod\305\263 aptikimui reikia HOLD (matuojamo \304\257ra\305\241o)\000"
+    "K\305\253r\304\227jo re\305\276imas laiko \304\257jungt\304\205 maitinim\304\205\000"
+    "I\305\241jungti aparatin\304\257 + programin\304\257\000"
+    "I\305\241jungti vartotojo stiprinim\304\205\000ATJUNGTI OSCILOGRAFO \304\256\304\226JIMUS?\000"
+    "Prie\305\241 \304\257jungdami atjunkite SWD derintuv\304\205\000"
+    "Atjunkite zond\304\205 nuo signalo\000Nepavyko pasirinkti DMM funkcijos\000"
+    "DMM nustojo atsakyti: perkrautas\000Brai\305\276oma...\000"
+    "\304\256junkite RUN ir baikite kitas operacijas\000"
+    "\304\256junkite RUN ir stabdykite GEN / kitas operacijas\000"
+    "Pirma \304\257junkite USB valdikl\304\257\000I\305\241eiti\000"
+    "Laukiamas intervalas turi b\305\253ti 40..110 kod\305\263\000Reikia gamyklinio kalibravimo\000"
+    "Gamyklinis kalibravimas neprieinamas\000"
+    "Gamyklinis kalibravimas neprieinamas\012Oscilografas naudoja apytiksles reik\305\241mes\000"
+    "Gamyklinis stiprinimas galios naujiems \304\257ra\305\241ams\000"
+    "Pasirinktas gamyklinis stiprinimas: i\305\241saugotos reik\305\241m\304\227s gr\304\257\305\276t\305\263\000"
+    "Gamyklinis sujungimo poslinkis i\305\241saugotas\000"
+    "Gamyklinis nulis galios naujiems \304\257ra\305\241ams\000Failas didesnis nei 64 KiB\000"
+    "Nepavyko nuskaityti failo\000Pirma baikite vykdomas operacijas\000"
+    "Pirma baikite duomen\305\263 perdavim\304\205\000"
+    "Pirma baikite HOLD, kalibravim\304\205 ar \304\257ra\305\241ym\304\205\000"
+    "Pirma baikite vykdom\304\205 operacij\304\205\000Pirma baikite ekrano nuotrauk\304\205\000"
+    "Pirma baikite kalibravim\304\205\000Pirma baikite bangos \304\257ra\305\241ym\304\205\000"
+    "Baigiami failai...\000Talpinti\000Aproksimacija vir\305\241ija kalibravimo ribas.\000Visas\000"
+    "Stiprinimo kalibravimas neprieinamas / u\305\276imtas\000"
+    "Stiprinimo JSON nei\305\241saugotas; nepakeista\000"
+    "Stiprinimo JSON nenuskaitytas arba diskas neprieinamas\000"
+    "Stiprinimo JSON nenuskaitytas ar nei\305\241saugotas; nepakeista\000"
+    "Stiprinimo suderinimas at\305\241auktas\000"
+    "Stiprinimas i\305\241saugotas; galios naujiems \304\257ra\305\241ams\000"
+    "GEN per DAC: kol veikia, oscilografo maks. da\305\276nis /2\000"
+    "Generatorius u\305\276imtas: bandykite, kai GEN bus nustatytas\000"
+    "Generatoriaus taktas ne\305\276inomas: \304\257junkite ir i\305\241junkite GEN\000"
+    "Generatoriaus klaida: i\305\241junkite ir \304\257junkite\000Generatorius naudojamas\000"
+    "Generatoriaus b\305\253sena nepatvirtinta: nustatykite i\305\241\304\227jim\304\205 GEN\000"
+    "\304\256\305\275EMINTI ABU OSCILOGRAFO \304\256\304\226JIMUS?\000\304\256\305\275EMINTI CH1?\000"
+    "Linijos perduodamos SWD\000Aparatinis stabdymas nepavyko; reikia perkrauti\000"
+    "Galioja aparatinis nulis: pirma naudokite gamyklin\304\257 nul\304\257\000"
+    "High neprieinamas; aktyvus Normal\000Istorija ir atskaita i\305\241valytos\000"
+    "Laikykite automatiniam nustatymui\000Laikykite masteliui ir poslinkiui\000"
+    "HOLD reikia tinkamo rodmens\000HOLD veikia tik DMM re\305\276ime\000Tik HOLD\000"
+    "I\305\241jungimui laikykite\000Nenaudojamas: i\305\241sijungs po 20 sekund\305\276i\305\263\000"
+    "Nepavyko nuskaityti vaizdo\000Vaizdas: vyksta ekrano siuntimas per USB\000Didinti\000"
+    "\304\256vesties perpildymas; spauskite dar kart\304\205\000Sujungimas auto\000"
+    "Sujungimo kalibravimas at\305\241auktas\000Sujungimo JSON nei\305\241saugotas; nepakeista\000"
+    "Sujungimas i\305\241j.\000Sujungimo poslinkis i\305\241saugotas\000"
+    "Sujungimas \304\257j.: tik CH1\000NETINKAMOS EKRANO PARINKTYS\000"
+    "Netinkamas arba sugadintas PNG\000\305\240okti\000"
+    "Kalbos \305\241riftai nerasti; \304\257diekite firmware .OSC per Recovery\000"
+    "S\304\205ra\305\241as\000\304\256kelti\000\304\256keliamas vaizdas...\000"
+    "LOGS aplanko skaitymo klaida\000"
+    "Senka baterija: i\305\241sijungs po 20 sekund\305\276i\305\263\000"
+    "Did\305\276iausias mastelis\000Matuoti sujungimo poslink\304\257\000Matuoti ton\304\205\000"
+    "Matavimo komanda u\305\276imta\000Matuojamas sujungimo poslinkis...\000"
+    "Matuoklis neprane\305\241\304\227 rankinio diapazono\000Ma\305\276iausias mastelis\000"
+    "Reikia \305\241varaus sinuso. Patikrinkite signal\304\205.\000"
+    "Reikia tik CH1, 10/25 ns, be Roll/GEN\000Reikia aktyvaus sujungimo ir trigerio Auto\000"
+    "\305\240is generatorius neturi AWG\000Ne\304\257kelta AWG banga\000"
+    "N\304\227ra CSV fail\305\263\000N\304\227ra DMM sesij\305\263\000Neatidarytas failas\000"
+    "Nepasirinktas failas\000N\304\227ra naujo \304\257ra\305\241o. Bandykite dar.\000"
+    "Nepasirinktas vaizdas\000\305\240iame modelyje n\304\227ra sujungimo poslinkio\000"
+    "\305\240is modelis nepalaiko sujungto fiksavimo\000"
+    "\305\240iame skleidime dar n\304\227ra \305\276ymi\305\263\000"
+    "N\304\227ra \304\257ra\305\241o, kur\304\257 galima judinti\000"
+    "N\304\227ra \304\257ra\305\241o masteliui keisti\000N\304\227ra \304\257ra\305\241\305\263\000"
+    "N\304\227ra atminties: nustatymai nebus i\305\241saugoti\000Nepasirinkta banga\000"
+    "N\304\227ra bang\305\263 \304\257ra\305\241\305\263\000Tai ne sesijos failas\000Nepritaikyta\000"
+    "Nepritaikyta: nepalaikomas i\305\241\304\227jimo da\305\276nis\000"
+    "Nepritaikyta: nepalaikomas diskretizavimo da\305\276nis\000"
+    "Nepritaikyta: nepalaikoma banga/da\305\276nis/u\305\276pildymas\000"
+    "\305\240iai sesijai tr\305\253ksta laisvos vietos\000"
+    "Fail\305\263 s\304\205ra\305\241ui tr\305\253ksta atminties\000"
+    "Sesij\305\263 s\304\205ra\305\241ui tr\305\253ksta atminties\000"
+    "Bang\305\263 s\304\205ra\305\241ui tr\305\253ksta atminties\000"
+    "Ne\304\257kelta: bangos atmintis ar da\305\276nis neprieinami\000"
+    "Poslinkis galioja naujiems \304\257ra\305\241ams (nei\305\241saugotas)\000"
+    "Poslinkis u\305\276 +-16 kod\305\263 rib\305\263\000Atidaryti\000"
+    "Kiti CAPTURES failai paliekami\000Ma\305\276inti\000PNG KODAVIMO KLAIDA\000"
+    "Prie\305\241sinchronizacija: ne Roll re\305\276ime\000"
+    "Profilis nei\305\241laik\304\227 tono patikr\305\263.\000Netinkamas profilio failas\000"
+    "Profilis i\305\241saugotas. Perkraukite, kad galiot\305\263.\000Protokolas\000"
+    "Diapazono komanda u\305\276imta\000"
+    "RAW NEPRIEINAMAS: \305\241uoliui reikia sulaikyto dekoduoto \304\257ra\305\241o\000"
+    "\304\256ra\305\241ymas at\305\241auktas; atidaromas Recovery\000"
+    "\304\256ra\305\241ymas at\305\241auktas; i\305\241sijungiama\000"
+    "Suma\305\276inkite sinuso lyg\304\257 arba keiskite CH1 mastel\304\257\000"
+    "Atskaitinei bangai reikia u\305\276baigto kadro\000"
+    "Atskaitinei bangai reikia matomo Y-T kanalo\000REL reikia tinkamo esamo rodmens\000"
+    "Funkcijai keisti atleiskite HOLD\000Atk\305\253rimui atlaisvinkite USB bang\304\205\000"
+    "I\305\241saugoj\304\231 perkraukite, kad galiot\305\263\000"
+    "Perkrovimas atmestas; 360 MHz apsauga neprieinama: aktyvus 200 MHz\000"
+    "Perkrovimas atmestas; takto gedimas: veikia su HSI, perkraukite\000"
+    "Perkrovimas atmestas: nustatymai nei\305\241saugoti; i\305\241junkite arba Recovery\000"
+    "Perkrovimas atmestas: atmintis nebaig\304\227; i\305\241junkite arba Recovery\000"
+    "Atkurti ir perkrauti\000ATKURTI NUSTATYMUS?\000Paleisti\000Darbo re\305\276imas jau aktyvus\000"
+    "Darbo re\305\276imas pritaikytas\000"
+    "Darbo re\305\276imas pritaikytas; paleiskite fiksavim\304\205 i\305\241 naujo\000"
+    "Darbo re\305\276imas u\305\276imtas: baikite esam\304\205 operacij\304\205\000"
+    "Darbo re\305\276imas nepakeistas; fiksavimas sustabdytas\000I\305\241saugoti profil\304\257\000"
+    "I\305\241saugoma i\305\241jungiant\000Nepavyko pritaikyti i\305\241saugoto DMM diapazono\000"
+    "I\305\241saugotos stiprinimo reik\305\241m\304\227s paliekamos\000"
+    "Galioja i\305\241saugotas sujungimo poslinkis\000"
+    "I\305\241saugotos nulio reik\305\241m\304\227s paliekamos\000Saugoma sesija...\000"
+    "\304\256ra\305\241oma banga...\000Ie\305\241koti dar\000Ie\305\241koma...\000"
+    "Ekrano nuotrauka: u\305\276fiksavimas u\305\276imtas\000EKRANO NUOTRAUKA AT\305\240AUKTA\000"
+    "NUOTRAUKOS U\305\275BAIGIMO KLAIDA\000PASIEKTA NUOTRAUK\305\262 PAVADINIM\305\262 RIBA\000"
+    "Ekrano nuotrauka nebaigta; atidaromas Recovery\000"
+    "Ekrano nuotrauka nebaigta; i\305\241sijungiama\000NUOTRAUKOS SINCHRONIZAVIMO KLAIDA\000"
+    "Ekrano nuotrauka: vyksta ekrano siuntimas per USB\000"
+    "Ekrano nuotrauk\305\263 sritis u\305\276imta\000EKRANO NUOTRAUK\305\262 SRITIS U\305\275IMTA\000"
+    "NUOTRAUKOS RA\305\240YMO KLAIDA\000Pasirinkite tinkl\304\205\000"
+    "Prie\305\241 kalibravim\304\205 pasirinkite oscilograf\304\205\000"
+    "Pirma pasirinkite oscilograf\304\205\000"
+    "Nuoseklioji i\305\241vestis u\305\276imta; i\305\241junkite GEN\000"
+    "Nuosekliosios i\305\241vesties klaida\000Nepavyko nuskaityti sesijos failo\000"
+    "Sesijos failo paie\305\241kos klaida\000Sesijai pirma reikia DMM rodmens\000"
+    "NUSTATYM\305\262 DISKAS NEPRIEINAMAS\000Nustatymai nei\305\241saugoti; atidaromas Recovery\000"
+    "Nustatymai nei\305\241saugoti; i\305\241sijungiama\000"
+    "Nustatymai atkurti i\305\241 atsargin\304\227s kopijos\000Nustatymai\000"
+    "Programinis nulis i\305\241j.; aparatinis nulis paliktas\000"
+    "Pastovus \304\257\304\227jimas; tik \305\241is taktas\000Stabdyti GEN / kalibruoti\000"
+    "Stabdyti GEN / matuoti\000Stabdyti GEN / nustatyti poslinkio PWM\000"
+    "Atminties klaida: nustatymai gali nei\305\241sisaugoti\000"
+    "Atmintis pilna: nustatymai nebus i\305\241saugoti\000Atmintis neprieinama\000"
+    "Atmintis nebaig\304\227; atidaromas Recovery\000Atmintis nebaig\304\227; i\305\241sijungiama\000"
+    "SWD aktyvus per Wi-Fi / Bluetooth\000Baig\304\227si SWD perdavimo laikas\000Skleidimas\000"
+    "Lentel\304\227\000Paskutin\304\227 sesija dar saugoma\000Tema \304\257kelta\000"
+    "Tema \304\257kelta; grafiko pakeitimai atmesti\000"
+    "TEMA ATKURTA; NEPAVYKO \304\256RA\305\240YTI TEMOS JSON\000"
+    "Tema atkurta i\305\241 ankstesn\304\227s kopijos\000"
+    "Termopora: MENU nustatykite rankin\304\231 sand\305\253r\304\205\000"
+    "Per daug eilu\304\215i\305\263: ilgesnis intervalas arba trumpesn\304\227 trukm\304\227\000"
+    "Ilgiausias tendencijos langas\000Trumpiausias tendencijos langas\000Trigeris centruotas\000"
+    "Pirma \304\257junkite CH1 sujungim\304\205 (Na\305\241umas)\000"
+    "Pirma i\305\241junkite i\305\241\304\227jim\304\205 arba pasirinkite AWG\000"
+    "Tipas {0}: sand\305\253ra {1}..{2} \302\260C\000Vienetas\000Nepalaikomas arba sugadintas BMP\000"
+    "Nepalaikomas arba sugadintas PNG\000Nepalaikomas i\305\241\304\227jimo da\305\276nis\000"
+    "Nepalaikomi i\305\241\304\227jimo nustatymai\000Nepalaikomas diskretizavimo da\305\276nis\000"
+    "Nepalaikoma banga/da\305\276nis/u\305\276pildymas\000USB Auto: kompiuteris nerastas\000"
+    "USB valdiklis Auto\000USB valdiklis \304\257jungtas\000USB valdiklis i\305\241jungtas\000"
+    "USB nuotolinis: i\305\241eiti laikykite MENU\000USB nuotolinis i\305\241j.\000"
+    "Naudokite bent 8 simbolius\000Naudokite CH1 sujungim\304\205, Auto ir 10/25 ns\000"
+    "NAUDOTI GAMYKLIN\304\256 STIPRINIM\304\204?\000NAUDOTI GAMYKLIN\304\256 NUL\304\256?\000"
+    "UTC sinchronizuotas\000Laukiama tinklo ar nar\305\241ykl\304\227s laiko\000"
+    "\305\275adinamas modulis\000Banga i\305\241trinta\000WI-FI TINKLAI\000"
+    "WI-FI SLAPTA\305\275ODIS\000BELAIDIS MODULIS\000"
+    "XY reikia \304\257jungt\305\263 ir matom\305\263 CH1 + CH2\000"
+    "XY reikia CH1 + CH2; aktyvus Y-T\000Nulio kalibravimas neprieinamas / u\305\276imtas\000"
+    "Nulio JSON nenuskaitytas: pirma \304\257kelkite j\304\257 i\305\241 naujo\000"
+    "Nulio pasirinkimas neprieinamas / u\305\276imtas\000"
+    "Masteliui ir poslinkiui reikia Y-T \304\257ra\305\241o\000"
+    "Mastelis ir poslinkis: ne Roll re\305\276ime\000Mastelis ir poslinkis atstatyti\000Kitas {0}\000"
+    "N\304\227ra u\305\276baigto \304\257ra\305\241o\000N\304\226RA DUOMEN\305\262\000"
+    "N\304\227ra duomen\305\263\000N\304\227ra ekrano nuotrauk\305\263\000Neprieinama\000"
+    "Nepamatuota\000I\305\241j.\000\304\256j.\000nepavyko\000"
+    "nepavyko i\305\241saugoti; palikta ankstesn\304\227\000i\305\241saugota\000"
+    "baig\304\227si laikas\000I\305\240J.\000\304\256J.\000APIE\000I\305\240VAIZDA\000PRIETAISAS\000"
+    "EKRANAS\000FAILAI IR USB\000STIPRINIMAS\000SUJUNGIMO POSLINKIS\000NA\305\240UMAS\000"
+    "MAITINIMAS\000OSCILOGRAFO KALIBRAVIMAS\000OSCILOGRAFO SPAR\304\214IOSIOS\000NUSTATYMAI\000"
+    "ATMINTIS\000PATARIMAI\000Tamsi\000Judinti vaizd\304\205\000Judinti bang\304\205\000"
+    "PARAMETRAI\000FFT \305\240ALTINIS NEPRIEINAMAS\000FFT NEPRIEINAMAS\000MATH N/T\000"
+    "XY REIKIA CH1 + CH2\000Re\305\276imas {0}; Oscilogr. {1}; GEN {2}; DMM {3}\000"
+    "\305\240ablonas\000Mi\305\241rus\000Etalonas 1kHz\000Prie\305\241sinchronizacija 100%\000"
+    "Prie\305\241sinchronizacija 0%\000Prie\305\241sinchronizacija {0} RUN re\305\276imui\000"
+    "Prie\305\241sinchronizacija {0}\000Zondas\000AUTO\000RANKINIS\000NE\305\275INOMAS\000Dideli\000"
+    "Normal\305\253s\000Paruo\305\241ta\000\304\256RA\305\240O PABAIGA\000PABAIGA\000"
+    "U\305\275 \304\256RA\305\240O RIB\305\262\000U\305\275 RIB\305\262\000"
+    "\304\256RA\305\240O PRAD\305\275IA\000PRAD\305\275IA\000atmesta\000Nuotolinis\000"
+    "Pradinis vaizdas\000Atstatyti mastel\304\257 ir poslink\304\257\000Atkurti paskutin\304\257\000"
+    "Atkurti paskutin\304\257 ({0})\000KLAIDA\000N/T\000OK\000laukiama\000"
+    "VID reik\305\241m\304\227\000Fonas\000Juosta / tendencija\000Kortel\304\227s r\304\227melis\000"
+    "Aktyvus kortel\304\227s \305\276enklas\000Kortel\304\227s \305\276enklai\000"
+    "Kortel\304\227s tekstas\000CH1\000CH2\000Skal\304\227s lankas\000Skal\304\227s padalos\000"
+    "Funkcijos \305\276enklas\000Informacijos eilut\304\227\000Math\000MAX reik\305\241m\304\227\000"
+    "MIN reik\305\241m\304\227\000Rodykl\304\227\000Skydeliai\000Diapazonas / REL\000"
+    "AUTO / RANKINIS\000Rodmenys\000Skal\304\227s skai\304\215iai\000Antrinis\000Antrinis tekstas\000"
+    "Pa\305\276ym\304\227jimas\000Statistikos pavadinimai\000\305\275ym\305\263 tekstas\000"
+    "Tekstas\000Slenka\000Pritaikyta {0} MHz (vir\305\241ija specifikacij\304\205)\000"
+    "{0}: {1} MHz\000HSI (i\305\241saug. {0})\000CPU {0} MHz  ADC {1}\000"
+    "{0} MHz (i\305\241saug. {1})\000DISKRETIZAVIMO DA\305\275NIS\000Mastelis / pad.\000"
+    "Dabartin\304\227\000Dienos \305\241viesa\000OSCILOGRAFO I\305\240D\304\226STYMAS\000"
+    "Vaizdas i\305\241saugotas kaip {0}\000Saugoma ekrano nuotrauka: {0}%\000"
+    "Ekrano nuotraukos i\305\241trintos: {0}/{1}\000Trinami vaizdai: {0}/{1}\000EKRANO NUOTRAUKOS\000"
+    "Tu\305\241\304\215ia\000Sesijos \305\276urnalo klaida: {0}\000"
+    "Sesija pilna, i\305\241saugota {0}\000SESIJOS \305\275URNALAS\000Ne sesija\000Skaitoma {0}%\000"
+    "\304\256ra\305\241oma {0}\000Sesija i\305\241saugota: {0}\000atminties klaida\000"
+    "{0} nebaigta\000DMM SESIJOS\000Apie\000Veiksmas neprieinamas\000Reguliavimo langeliai\000"
+    "Patariamieji \304\257sp\304\227jimai\000I\305\241vaizda\000AUTO mygtukas\000"
+    "AUTO vertikalus poslinkis\000Automatinis i\305\241jungimas\000Ap\305\241vietimo laikas\000"
+    "Baterija\000Baterijos stiprinimas\000Baterijos poslinkis\000Ry\305\241kumas\000"
+    "I\305\241trinti ekrano nuotraukas\000I\305\241trinti bang\305\263 \304\257ra\305\241us\000"
+    "Takto indikatorius\000U\305\276baigimai\000Kritiniai \304\257sp\304\227jimai\000Prietaisas\000"
+    "Ekranas\000DMM: atsiminti funkcij\304\205\000Laukiamas intervalas\000F2 laikymas\000"
+    "F4 laikymas\000Gamyklinis stiprinimas\000Failai ir USB\000Galiojantis stiprinimas\000"
+    "Generatorius paleid\305\276iant\000Generatoriaus i\305\241d\304\227stymas\0001 kHz etalonas\000"
+    "Aparatinis nulis (PWM)\000Ap\305\241vietimas neveikiant\000Galioja\000CH1 sujungimas\000"
+    "Sujungimo stiprinimas ir laikas\000Sujungimo poslinkis\000Apversti mastelio mygtukus\000"
+    "I\305\241laikyti mastel\304\257\000Kalba\000Kairys mygtukas meniu\000"
+    "Suderinti su kitu kanalu\000Meniu kontrastas\000Poslinkis\000Slinkimo kryptis\000"
+    "Na\305\241umas\000I\305\241jungimo laikymas\000Eiga\000Rodmens skaitmen\305\263 dydis\000"
+    "\304\256ra\305\241o atmintis\000Recovery / USB failai\000Etalonas zondo gale\000"
+    "Etalono \305\276ingsnis\000I\305\241 naujo \304\257kelti kalibravimo JSON\000"
+    "I\305\241 naujo \304\257kelti nustatym\305\263 JSON\000"
+    "I\305\241 naujo \304\257kelti temos JSON\000Gamykliniai nustatymai\000"
+    "Perkrauti prietais\304\205\000Atkurti nustatymus\000Darbo re\305\276imas\000I\305\241saugoti\000"
+    "I\305\241saugota\000I\305\241saugota: {0}\000Oscilografo kalibravimas\000"
+    "Oscilografo spar\304\215iosios\000Ekrano nuotraukos\000Programinis nulis\000"
+    "Prad\304\227ti matavim\304\205\000Atmintis\000Sukeisti CH1/CH2\000Patarimai\000"
+    "Vir\305\241utin\304\227s juostos skaitiklis\000Naudojimo patarimai\000USB valdiklis\000"
+    "USB nuotolinis\000Naudoti \304\257taisyt\304\205 tem\304\205\000"
+    "Naudoti gamyklin\304\257 stiprinim\304\205\000Naudoti gamyklin\304\257 nul\304\257\000V/div\000"
+    "Pabusti matuojant\000Bang\305\263 \304\257ra\305\241ai\000Belaidis modulis\000Laisva\000"
+    "Pus\304\227 sinuso\000Teigiamas sinusas\000Pj\305\253klin\304\227\000Sinusas\000"
+    "Sta\304\215iakamp\304\227\000Trikamp\304\227\000Trumpas langas f/T\000U\305\276fiksavimas\000"
+    "\305\275ymekli\305\263 nustatymai\000"
+    "Abu oscilografo \304\257\304\227jimai turi b\305\253ti atjungti\000PROGRAMINIS NULIS\000"
+    "Sta\304\215iakampis i\305\241\304\227jimas\000VID\000MAX\000MIN\000AUTO NUSTATYMAS\000"
+    "KALIBRUOJAMA\000KALIBRAVIMO KLAIDA\000FIKSAVIMO KLAIDA\000FIKSAVIMO PERPILDYMAS\000"
+    "BAIG\304\226SI FIKSAVIMO LAIKAS\000FIKSAVIMO NUSTATYM\305\262 KLAIDA\000ROLL / TARPAS\000"
+    "LAUKIAMA DUOMEN\305\262\000FAT: prijungta\000Laisva: {0} KiB\000"
+    "Nepavyko nuskaityti laisvos vietos ({0})\000Atmintis pilna\000"
+    "Nepavyko paruo\305\241ti aplank\305\263 ({0})\000Nepavyko prijungti FAT ({0})\000"
+    "I\305\241orin\304\227 NOR: {0} MiB\000I\305\241orin\304\227 NOR neprieinama\000Storas\000"
+    "Plonas\000Temperat\305\253ra\000Tema: \304\257taisyta\000Tema: savas JSON\000Laikas / pad.\000"
+    "I\305\241 viso {0} ta\305\241k\305\263\000Kreiv\304\227s ry\305\241kumas\000"
+    "{0} .. {1} / AUTO MASTELIS\000{0}  vid. {1}\000{0}  vid. {1}  OL\000min {0}  max {1}\000"
+    "n\304\227ra duomen\305\263\000Dar n\304\227ra tinkam\305\263 matavim\305\263\000"
+    "n\304\227ra reik\305\241m\304\227s\000Dabar\0001 matavimas / sesijos istorija\000"
+    "{0} matav. / sesijos istorija\000Bet kuris\000{0} (maks.)\000{0} (min.)\000Tarp\000"
+    "Centruoti triger\304\257\000{0} kod.\000Frontas\000Kritimas\000Krintantis\000"
+    "Auk\305\241tas lygis\000Ma\305\276iau nei\000\305\275emas lygis\000Apatin\304\227 riba\000"
+    "Daugiau nei\000Neigiamas\000Triuk\305\241mo slopinimas\000Normal\000U\305\276 rib\305\263\000"
+    "Poli\305\241kumas\000Teigiamas\000Prie\305\241sinchronizacija\000Impulso plotis\000"
+    "{0} (neapdor.)\000Kilimas\000Kylantis\000Neu\305\276baigtas impulsas\000Single\000"
+    "\305\240altinis\000TRIGERIS\000Kilimo/kritimo laikas\000Tipas\000"
+    "Vir\305\241utin\304\227 riba\000Video\000Bet kuris laukas\000Bet kuri eilut\304\227\000"
+    "Sinchr. pagal\0001 laukas\0002 laukas\000Eilut\304\227\000NTSC\000PAL/SECAM\000Standartas\000"
+    "Ne\305\276inoma\000Nei\305\241saugoti pakeitimai atmesti. {0}\000Veikia {0}\000{0}\000"
+    "Auto (tik {0} MHz)\000\304\256jungta (tik {0} MHz)\000{0}, i\305\241j. ties {1}\000"
+    "{0}, i\305\241j. su HSI\000AC slenkstis\000Rodmens spalva\000DC slenkstis\000"
+    "Pavojaus \305\276enklas pasiekus slenkst\304\257\000\304\256tampos \304\257sp\304\227jimas\000"
+    "\304\256TAMPOS \304\256SP\304\226JIMAS\000Abu\000DMM\000Oscilogr.\000"
+    "Bangai {0} reikia {1} KiB, laisva {2} KiB\012Bandykite CSV.gz arba RAW.gz.\000"
+    "Bangai {0} reikia {1} KiB, laisva {2} KiB\012Bandykite trumpesn\304\257 \304\257ra\305\241\304\205.\000"
+    "\305\240iai bangai tr\305\253ksta laisvos vietos\000"
+    "{0} tr\305\253ksta laisvos vietos\012Bandykite RAW.gz arba trumpesn\304\257 \304\257ra\305\241\304\205.\000"
+    "{0} tr\305\253ksta laisvos vietos\012Bandykite trumpesn\304\257 \304\257ra\305\241\304\205.\000"
+    "Bangos \304\257ra\305\241ymo klaida / n\304\227ra u\305\276baigto \304\257ra\305\241o\000"
+    "Bangos \304\257ra\305\241ymo klaida: atminties klaida\000BANGA\000"
+    "Bangos {0} sritis u\305\276imta\000Bang\305\263 valymas sustabdytas: i\305\241trinta {0}/{1}\000"
+    "Bang\305\263 \304\257ra\305\241ai i\305\241trinti: {0}/{1}\000"
+    "Trinami bang\305\263 \304\257ra\305\241ai: {0}/{1}\000BANG\305\262 \304\256RA\305\240AI\000"
+    "X-Y reikia \304\257jungt\305\263 CH1 ir CH2\000Taikoma\000"
+    "nepavyko: gamyklinis kalibravimas neprieinamas\000"
+    "nepavyko: \304\257\304\227jimas nestabilus / per didelis poslinkis\000"
+    "Naujas \304\257ra\305\241as\000"
+    "atlikta; fiksavimo atk\305\253rimas nepavyko: RUN arba perkraukite\000Atkuriama\000"
+    "T\304\231sti RUN\000Imamos atskaitos\000Nusistovi\000B\305\253sena\000viskas\000"
+    "anks\304\215iau/v\304\227liau\000v\304\227liau/anks\304\215iau\000"
+    "MASTELIS {0}  Up/Dn mastelis  L/R {1}\000";
+constexpr uint16_t Offsets_lt[TextCount * VariantCount] = {
+    1, 1, 1, 12, 12, 12, 22, 22, 22, 39, 39, 39, 51, 51, 51, 62, 62, 62, 99, 99, 99, 122, 122, 122,
+    146, 146, 146, 163, 163, 163, 174, 174, 174, 192, 192, 192, 200, 200, 200, 211, 211, 211, 221, 221, 221, 229, 229, 229,
+    242, 242, 242, 264, 264, 264, 284, 284, 284, 309, 309, 309, 334, 334, 334, 347, 347, 347, 362, 362, 362, 371, 371, 371,
+    384, 384, 384, 409, 409, 409, 421, 421, 421, 431, 431, 431, 452, 452, 452, 461, 461, 461, 478, 478, 478, 498, 498, 498,
+    505, 505, 505, 513, 513, 513, 523, 523, 523, 552, 552, 552, 566, 566, 566, 621, 621, 621, 633, 633, 633, 644, 644, 644,
+    648, 648, 648, 654, 654, 654, 659, 659, 659, 688, 688, 688, 715, 715, 715, 727, 727, 727, 751, 751, 751, 771, 771, 771,
+    792, 792, 792, 803, 803, 803, 818, 818, 818, 845, 845, 845, 856, 856, 856, 873, 873, 873, 890, 890, 890, 915, 915, 915,
+    932, 932, 932, 956, 956, 956, 979, 979, 979, 1001, 1001, 1001, 1025, 1025, 1025, 1041, 1041, 1041, 1056, 1056, 1056, 1076, 1076, 1076,
+    1100, 1100, 1100, 1106, 1106, 1106, 1142, 1142, 1142, 1176, 1176, 1176, 1180, 1180, 1180, 1191, 1191, 1191, 1201, 1201, 1201, 1208, 1208, 1208,
+    1217, 1217, 1217, 1224, 1224, 1224, 1232, 1232, 1232, 1242, 1242, 1242, 1253, 1253, 1253, 1260, 1260, 1260, 1266, 1266, 1280, 1286, 1286, 1286,
+    1295, 1295, 1295, 1308, 1308, 1308, 1326, 1326, 1326, 1342, 1342, 1342, 1361, 1361, 1361, 1369, 1369, 1382, 1391, 1391, 1404, 1413, 1413, 1413,
+    1445, 1445, 1445, 1473, 1473, 1473, 1499, 1499, 1499, 1520, 1520, 1520, 1539, 1539, 1539, 1554, 1554, 1554, 1567, 1567, 1567, 1574, 1574, 1574,
+    1585, 1585, 1585, 1628, 1628, 1628, 1637, 1637, 1637, 1676, 1676, 1676, 1707, 1707, 1707, 1759, 1759, 1759, 1780, 1780, 1780, 1805, 1805, 1805,
+    1812, 1830, 1844, 1856, 1856, 1856, 1877, 1877, 1877, 1885, 1885, 1885, 1897, 1897, 1897, 1916, 1916, 1916, 1931, 1931, 1931, 1941, 1941, 1959,
+    1971, 1971, 1971, 1992, 1992, 1992, 2003, 2003, 2003, 2029, 2029, 2043, 2051, 2051, 2051, 2078, 2098, 2114, 2123, 2123, 2123, 2150, 2150, 2150,
+    2161, 2161, 2161, 2168, 2168, 2168, 2183, 2183, 2183, 2190, 2190, 2190, 2200, 2200, 2200, 2206, 2206, 2206, 2212, 2212, 2212, 2218, 2218, 2218,
+    2233, 2233, 2233, 2242, 2242, 2242, 2269, 2269, 2269, 2310, 2310, 2310, 2326, 2326, 2326, 2337, 2337, 2337, 2384, 2384, 2384, 2436, 2436, 2436,
+    2476, 2476, 2476, 2487, 2487, 2487, 2531, 2531, 2531, 2551, 2551, 2551, 2566, 2566, 2566, 2582, 2582, 2582, 2598, 2598, 2598, 2607, 2607, 2607,
+    2615, 2615, 2615, 2620, 2620, 2620, 2639, 2639, 2639, 2654, 2654, 2654, 2664, 2664, 2677, 2685, 2685, 2685, 2736, 2736, 2736, 2794, 2794, 2794,
+    2861, 2861, 2861, 2893, 2893, 2893, 2939, 2939, 2939, 2991, 2991, 2991, 3036, 3036, 3036, 3077, 3077, 3077, 3113, 3113, 3113, 3155, 3155, 3155,
+    3190, 3190, 3190, 3233, 3233, 3233, 3269, 3269, 3269, 3311, 3311, 3311, 3346, 3346, 3346, 3389, 3389, 3389, 3437, 3437, 3437, 3490, 3490, 3490,
+    3537, 3537, 3537, 3566, 3566, 3566, 3594, 3594, 3594, 3625, 3625, 3625, 3649, 3649, 3649, 3691, 3691, 3691, 3732, 3732, 3732, 3745, 3745, 3745,
+    3754, 3754, 3754, 3764, 3764, 3764, 3776, 3776, 3776, 3785, 3785, 3785, 3795, 3795, 3795, 3806, 3806, 3806, 3813, 3813, 3813, 3822, 3822, 3822,
+    3833, 3833, 3833, 3837, 3837, 3837, 3847, 3847, 3847, 3858, 3858, 3858, 3867, 3867, 3867, 3880, 3880, 3880, 3913, 3913, 3913, 3946, 3946, 3946,
+    3954, 3954, 3954, 3966, 3966, 3966, 3989, 3989, 3989, 4005, 4005, 4005, 4022, 4022, 4022, 4040, 4040, 4040, 4058, 4058, 4058, 4066, 4066, 4066,
+    4092, 4092, 4092, 4099, 4099, 4099, 4110, 4110, 4110, 4116, 4116, 4116, 4116, 4116, 4116, 4124, 4124, 4124, 4131, 4131, 4131, 4139, 4139, 4139,
+    4146, 4146, 4146, 4157, 4157, 4157, 4124, 4124, 4124, 4163, 4163, 4163, 4179, 4179, 4179, 4190, 4190, 4190, 4131, 4131, 4131, 4201, 4201, 4201,
+    4212, 4212, 4212, 4220, 4220, 4220, 4231, 4231, 4231, 4237, 4237, 4237, 4245, 4245, 4245, 4253, 4253, 4253, 4270, 4270, 4270, 4288, 4288, 4288,
+    4301, 4301, 4301, 4317, 4317, 4317, 4335, 4335, 4335, 4343, 4343, 4343, 4352, 4352, 4352, 4365, 4365, 4365, 4374, 4374, 4374, 4384, 4384, 4384,
+    4392, 4392, 4392, 4403, 4403, 4403, 4421, 4421, 4421, 4439, 4439, 4439, 4462, 4462, 4462, 4470, 4470, 4470, 4482, 4482, 4482, 4490, 4490, 4490,
+    4499, 4499, 4499, 4514, 4514, 4514, 4522, 4522, 4522, 4533, 4533, 4533, 4544, 4544, 4544, 4554, 4554, 4554, 4560, 4560, 4560, 4574, 4574, 4574,
+    4582, 4582, 4582, 4601, 4601, 4601, 4614, 4614, 4614, 4623, 4623, 4623, 4632, 4632, 4632, 4636, 4636, 4636, 4658, 4658, 4658, 4680, 4680, 4680,
+    4697, 4697, 4697, 4712, 4712, 4712, 4716, 4716, 4716, 4735, 4735, 4735, 4750, 4750, 4750, 4761, 4761, 4761, 4772, 4772, 4772, 4785, 4785, 4785,
+    4795, 4795, 4795, 4806, 4806, 4806, 4825, 4825, 4825, 4845, 4845, 4845, 4869, 4869, 4869, 4891, 4891, 4891, 4910, 4910, 4910, 4915, 4915, 4915,
+    4931, 4931, 4931, 4944, 4944, 4944, 4968, 4968, 4968, 4993, 4993, 4993, 5026, 5026, 5026, 5042, 5042, 5042, 5061, 5061, 5061, 5082, 5082, 5082,
+    5096, 5096, 5096, 5107, 5107, 5107, 5127, 5127, 5127, 5145, 5145, 5145, 5164, 5164, 5164, 5184, 5184, 5184, 5202, 5202, 5202, 5221, 5221, 5221,
+    5226, 5226, 5226, 5252, 5252, 5252, 5276, 5276, 5276, 5286, 5286, 5286, 5290, 5290, 5290, 5307, 5307, 5307, 5325, 5325, 5325, 5335, 5335, 5335,
+    5346, 5346, 5346, 5360, 5360, 5360, 5364, 5364, 5364, 5375, 5375, 5375, 5394, 5394, 5394, 5401, 5401, 5401, 5414, 5414, 5414, 5424, 5424, 5424,
+    5430, 5430, 5430, 5450, 5450, 5450, 5457, 5457, 5457, 5469, 5469, 5469, 5475, 5475, 5475, 5487, 5487, 5487, 5496, 5496, 5496, 5506, 5506, 5506,
+    5521, 5521, 5521, 5539, 5539, 5539, 5556, 5556, 5556, 5565, 5565, 5565, 5577, 5577, 5577, 5601, 5601, 5601, 5615, 5615, 5615, 5636, 5636, 5636,
+    5657, 5657, 5657, 5663, 5663, 5663, 5681, 5681, 5681, 5693, 5693, 5693, 5701, 5701, 5701, 5715, 5715, 5715, 5737, 5737, 5737, 5747, 5747, 5747,
+    5755, 5755, 5755, 5760, 5760, 5760, 5769, 5769, 5769, 5791, 5791, 5791, 5808, 5808, 5808, 5826, 5826, 5826, 5834, 5834, 5834, 5849, 5849, 5849,
+    5859, 5859, 5859, 5867, 5867, 5867, 5881, 5881, 5881, 5901, 5901, 5901, 5910, 5910, 5910, 5914, 5914, 5914, 5928, 5928, 5928, 5951, 5951, 5951,
+    5958, 5958, 5958, 6006, 6006, 6006, 6047, 6047, 6047, 6083, 6083, 6083, 6117, 6117, 6117, 6146, 6146, 6146, 6173, 6173, 6173, 6197, 6197, 6197,
+    6223, 6223, 6223, 6253, 6253, 6253, 6286, 6286, 6286, 6324, 6324, 6324, 6354, 6354, 6354, 6398, 6398, 6398, 6417, 6417, 6417, 6440, 6440, 6440,
+    6466, 6466, 6466, 6495, 6495, 6495, 6520, 6520, 6520, 6543, 6543, 6543, 6574, 6574, 6574, 6597, 6597, 6597, 6634, 6634, 6634, 6658, 6658, 6658,
+    1224, 1224, 1224, 6679, 6679, 6679, 6689, 6689, 6689, 6699, 6699, 6699, 6713, 6713, 6713, 6719, 6719, 6719, 6727, 6727, 6727, 6735, 6735, 6735,
+    6742, 6742, 6742, 6751, 6751, 6751, 6760, 6760, 6760, 6773, 6773, 6773, 6782, 6782, 6782, 6799, 6799, 6799, 6808, 6808, 6808, 6816, 6816, 6816,
+    6862, 6862, 6862, 6899, 6899, 6899, 6909, 6909, 6909, 6954, 6954, 6954, 7001, 7001, 7001, 7043, 7043, 7043, 7082, 7082, 7082, 7094, 7094, 7094,
+    7119, 7119, 7119, 7160, 7160, 7160, 7174, 7174, 7174, 7185, 7185, 7185, 7200, 7200, 7200, 7214, 7214, 7214, 7244, 7244, 7244, 7260, 7260, 7260,
+    7302, 7302, 7302, 7326, 7326, 7326, 7337, 7337, 7337, 7375, 7375, 7375, 7413, 7413, 7413, 7464, 7464, 7464, 7505, 7505, 7505, 7539, 7539, 7539,
+    7567, 7567, 7567, 7577, 7577, 7577, 7589, 7589, 7589, 7606, 7606, 7606, 7617, 7617, 7617, 7641, 7641, 7641, 7664, 7664, 7664, 7670, 7670, 7670,
+    7683, 7683, 7683, 7697, 7697, 7697, 7714, 7714, 7714, 5450, 5450, 5450, 7725, 7725, 7725, 7740, 7740, 7740, 7749, 7749, 7749, 7763, 7763, 7763,
+    7785, 7785, 7785, 7799, 7799, 7799, 7819, 7819, 7819, 7834, 7834, 7834, 7845, 7845, 7845, 7859, 7859, 7859, 7873, 7873, 7873, 7882, 7882, 7882,
+    7903, 7903, 7903, 7918, 7918, 7918, 7946, 7946, 7946, 7957, 7957, 7957, 7963, 7963, 7963, 7993, 7993, 7993, 8013, 8013, 8013, 8024, 8024, 8024,
+    8038, 8038, 8038, 8056, 8056, 8056, 8070, 8070, 8070, 8081, 8081, 8081, 8108, 8108, 8108, 8168, 8168, 8168, 8211, 8211, 8211, 8250, 8250, 8250,
+    8298, 8298, 8298, 8348, 8348, 8348, 8406, 8406, 8406, 8456, 8456, 8456, 8489, 8489, 8489, 8499, 8499, 8499, 8507, 8507, 8507, 5469, 5469, 5469,
+    8512, 8512, 8512, 8522, 8522, 8522, 8528, 8528, 8528, 8535, 8535, 8535, 8547, 8547, 8547, 8569, 8569, 8569, 8581, 8581, 8581, 8596, 8596, 8596,
+    8612, 8612, 8612, 8639, 8639, 8639, 8649, 8649, 8649, 8670, 8670, 8670, 8683, 8683, 8683, 8701, 8701, 8701, 8712, 8712, 8712, 8723, 8723, 8723,
+    8738, 8738, 8738, 8748, 8748, 8748, 8761, 8761, 8761, 8777, 8777, 8777, 8791, 8791, 8791, 8806, 8806, 8806, 8824, 8824, 8824, 8856, 8856, 8856,
+    8874, 8874, 8874, 8891, 8891, 8891, 8898, 8898, 8898, 192, 192, 192, 8912, 8912, 8912, 8927, 8927, 8927, 8932, 8932, 8932, 8948, 8948, 8948,
+    8974, 8974, 8974, 8984, 8984, 8984, 8994, 8994, 8994, 9010, 9010, 9010, 9018, 9018, 9018, 9028, 9028, 9028, 9066, 9066, 9066, 9088, 9088, 9088,
+    644, 644, 644, 9103, 9103, 9103, 9114, 9114, 9114, 9126, 9126, 9126, 9135, 9135, 9135, 8927, 8927, 8927, 9139, 9139, 9139, 9151, 9151, 9151,
+    9162, 9162, 9162, 1224, 1224, 1224, 9169, 9169, 9169, 9208, 9208, 9208, 9220, 9220, 9220, 9236, 9236, 9236, 9244, 9244, 9244, 9259, 9259, 9259,
+    9265, 9265, 9265, 9287, 9287, 9287, 9297, 9297, 9297, 9307, 9307, 9307, 9314, 9314, 9314, 9330, 9330, 9330, 9345, 9345, 9345, 9360, 9360, 9360,
+    9374, 9374, 9374, 9388, 9388, 9388, 9395, 9395, 9395, 9405, 9405, 9405, 9416, 9416, 9416, 9427, 9427, 9427, 9461, 9461, 9461, 9491, 9491, 9491,
+    9502, 9502, 9502, 9526, 9526, 9526, 9550, 9550, 9550, 9559, 9559, 9559, 9592, 9592, 9592, 9600, 9600, 9600, 9638, 9638, 9638, 9676, 9676, 9676,
+    9722, 9722, 9722, 9753, 9753, 9753, 9786, 9786, 9786, 9830, 9830, 9830, 9861, 9861, 9861, 9874, 9874, 9874, 9884, 9884, 9884, 9914, 9914, 9914,
+    9948, 9948, 9948, 9978, 9978, 9978, 10001, 10001, 10001, 10027, 10027, 10027, 10033, 10033, 10033, 10049, 10049, 10049, 10065, 10065, 10065, 10074, 10074, 10074,
+    10100, 10100, 10100, 10118, 10118, 10118, 10137, 10137, 10137, 10187, 10187, 10187, 10210, 10210, 10210, 10250, 10250, 10250, 10278, 10278, 10278, 10305, 10305, 10305,
+    10315, 10315, 10315, 10334, 10334, 10334, 10349, 10349, 10349, 10378, 10378, 10378, 10395, 10395, 10395, 10416, 10416, 10416, 10427, 10427, 10427, 10442, 10442, 10442,
+    10475, 10475, 10475, 10533, 10533, 10533, 10580, 10580, 10580, 10629, 10629, 10629, 10639, 10639, 10639, 10666, 10666, 10666, 10680, 10680, 10680, 10688, 10688, 10688,
+    10714, 10714, 10714, 10726, 10726, 10726, 10735, 10735, 10735, 10752, 10752, 10752, 10762, 10762, 10762, 10773, 10773, 10773, 10795, 10795, 10795, 10806, 10806, 10806,
+    10824, 10824, 10824, 10841, 10841, 10841, 10889, 10889, 10889, 10906, 10906, 10906, 10960, 10960, 10960, 11002, 11002, 11002, 11041, 11041, 11041, 11086, 11086, 11086,
+    11134, 11134, 11134, 11176, 11176, 11176, 11188, 11188, 11188, 11199, 11199, 11199, 11211, 11211, 11211, 11225, 11225, 11225, 11269, 11269, 11269, 11319, 11319, 11319,
+    11348, 11348, 11348, 11385, 11385, 11385, 11407, 11407, 11407, 11412, 11412, 11412, 11421, 11421, 11421, 11438, 11438, 11438, 11455, 11455, 11455, 11460, 11460, 11460,
+    11476, 11476, 11476, 11484, 11484, 11484, 11497, 11497, 11497, 11520, 11520, 11520, 11540, 11540, 11540, 11569, 11569, 11569, 11600, 11600, 11600, 11640, 11640, 11640,
+    11693, 11693, 11693, 11738, 11738, 11738, 11788, 11788, 11788, 11836, 11836, 11836, 11882, 11882, 11882, 11896, 11896, 11896, 11940, 11940, 11940, 11949, 11949, 11949,
+    11957, 11957, 11957, 11962, 11962, 11962, 11977, 11977, 11977, 11986, 11986, 11986, 12003, 12003, 12003, 12014, 12014, 12014, 12027, 12027, 12027, 12044, 12044, 12044,
+    12061, 12061, 12061, 12075, 12075, 12075, 12088, 12088, 12088, 12095, 12095, 12095, 12107, 12107, 12107, 12120, 12120, 12120, 10305, 10305, 10305, 6713, 6713, 6713,
+    12133, 12133, 12133, 12139, 12139, 12139, 12157, 12157, 12157, 12192, 12192, 12192, 12202, 12202, 12202, 12211, 12211, 12211, 12218, 12218, 12218, 12253, 12253, 12253,
+    12294, 12294, 12294, 12305, 12305, 12305, 12315, 12315, 12315, 12323, 12323, 12323, 12331, 12331, 12331, 12338, 12338, 12338, 12353, 12353, 12353, 12370, 12370, 12370,
+    12377, 12377, 12377, 12389, 12389, 12389, 12404, 12404, 12404, 12413, 12413, 12413, 12421, 12421, 12421, 12436, 12436, 12436, 12436, 12436, 12436, 12447, 12447, 12447,
+    12496, 12496, 12496, 12535, 12535, 12535, 12578, 12578, 12578, 12586, 12586, 12586, 12595, 12595, 12595, 12612, 12612, 12612, 12632, 12632, 12632, 12647, 12647, 12647,
+    12659, 12659, 12659, 12676, 12676, 12676, 12691, 12691, 12691, 12709, 12709, 12709, 12739, 12739, 12739, 12748, 12748, 12748, 12759, 12759, 12759, 12768, 12768, 12768,
+    12815, 12815, 12815, 12825, 12825, 12825, 12851, 12851, 12851, 12865, 12865, 12865, 12887, 12887, 12887, 12930, 12930, 12930, 12977, 12977, 12977, 13012, 13012, 13012,
+    13020, 13020, 13020, 13038, 13038, 13038, 13093, 13093, 13093, 13118, 13118, 13118, 13134, 13134, 13134, 13149, 13149, 13149, 13165, 13165, 13165, 13181, 13181, 13181,
+    13207, 13207, 13207, 13216, 13216, 13216, 13232, 13232, 13232, 13238, 13238, 13238, 13276, 13276, 13276, 13326, 13326, 13326, 13369, 13369, 13369, 13392, 13392, 13392,
+    13431, 13431, 13431, 13450, 13450, 13450, 13466, 13466, 13466, 13510, 13510, 13510, 13547, 13547, 13547, 13565, 13565, 13565, 13572, 13572, 13572, 13603, 13603, 13603,
+    13630, 13630, 13630, 9114, 9114, 9114, 1224, 1224, 1224, 13656, 13656, 13656, 13667, 13667, 13667, 13676, 13676, 13676, 13686, 13686, 13686, 13698, 13698, 13698,
+    13716, 13716, 13716, 13725, 13725, 13725, 13753, 13753, 13753, 13757, 13757, 13757, 13786, 13786, 13786, 13796, 13796, 13796, 13806, 13806, 13806, 13819, 13819, 13819,
+    13830, 13830, 13830, 13849, 13849, 13849, 13874, 13874, 13874, 13891, 13891, 13891, 13911, 13911, 13911, 13925, 13925, 13925, 13936, 13936, 13936, 13956, 13956, 13956,
+    13962, 13962, 13962, 13980, 13980, 13980, 13990, 13990, 13990, 14007, 14007, 14007, 5457, 5457, 5457, 14016, 14016, 14016, 14031, 14031, 14031, 14042, 14042, 14042,
+    14066, 14066, 14066, 14077, 14077, 14077, 14101, 14101, 14101, 14118, 14118, 14118, 14140, 14140, 14140, 14157, 14157, 14157, 14175, 14175, 14175, 14184, 14184, 14184,
+    14195, 14195, 14195, 14210, 14210, 14210, 14227, 14227, 14227, 14238, 14238, 14238, 14247, 14247, 14247, 14291, 14291, 14291, 14327, 14327, 14327, 14376, 14376, 14376,
+    14391, 14391, 14391, 14400, 14400, 14400, 14412, 14412, 14412, 14462, 14462, 14462, 14488, 14488, 14488, 14493, 14493, 14493, 14534, 14534, 14534, 14582, 14582, 14582,
+    14617, 14617, 14617, 14633, 14633, 14633, 14669, 14669, 14669, 14704, 14704, 14704, 14724, 14724, 14724, 14772, 14772, 14772, 14798, 14798, 14798, 14829, 14829, 14829,
+    14858, 14858, 14858, 14883, 14883, 14883, 14938, 14938, 14938, 14989, 14989, 14989, 15031, 15031, 15031, 15080, 15080, 15080, 15085, 15085, 15085, 15104, 15104, 15104,
+    15128, 15128, 15128, 15160, 15160, 15160, 15199, 15199, 15199, 15210, 15210, 15210, 15235, 15235, 15235, 15286, 15286, 15286, 15323, 15323, 15323, 15349, 15349, 15349,
+    15380, 15380, 15380, 15435, 15435, 15435, 15475, 15475, 15475, 15510, 15510, 15510, 15550, 15550, 15550, 15610, 15610, 15610, 15632, 15632, 15632, 15675, 15675, 15675,
+    15716, 15716, 15716, 15754, 15754, 15754, 15806, 15806, 15806, 15853, 15853, 15853, 15886, 15886, 15886, 15943, 15943, 15943, 15987, 15987, 15987, 16019, 16019, 16019,
+    16065, 16065, 16065, 16102, 16102, 16102, 2861, 2861, 2861, 16141, 16141, 16141, 16163, 16163, 16163, 16191, 16191, 16191, 16232, 16232, 16232, 16274, 16274, 16274,
+    16306, 16306, 16306, 16348, 16348, 16348, 16374, 16374, 16374, 16415, 16415, 16415, 16445, 16445, 16445, 16479, 16479, 16479, 16522, 16522, 16522, 16549, 16549, 16549,
+    16577, 16577, 16577, 16611, 16611, 16611, 16636, 16636, 16636, 16662, 16662, 16662, 16689, 16689, 16689, 16722, 16722, 16722, 16764, 16764, 16764, 16801, 16801, 16801,
+    16834, 16834, 16834, 16870, 16870, 16870, 16903, 16903, 16903, 16934, 16934, 16934, 16971, 16971, 16971, 17028, 17028, 17028, 17067, 17067, 17067, 17099, 17099, 17099,
+    17144, 17144, 17144, 17180, 17180, 17180, 17230, 17230, 17230, 17261, 17261, 17261, 17287, 17287, 17287, 17322, 17322, 17322, 17356, 17356, 17356, 17403, 17403, 17403,
+    17421, 17421, 17421, 17476, 17476, 17476, 17508, 17508, 17508, 17548, 17548, 17548, 17582, 17582, 17582, 17616, 17616, 17616, 17652, 17652, 17652, 17690, 17690, 17690,
+    17727, 17727, 17727, 17773, 17773, 17773, 17802, 17802, 17802, 17829, 17829, 17829, 17875, 17875, 17875, 17933, 17933, 17933, 17975, 17975, 17975, 17989, 17989, 17989,
+    18020, 18020, 18020, 18074, 18074, 18074, 18102, 18102, 18102, 18121, 18121, 18121, 18165, 18165, 18165, 18196, 18196, 18196, 18210, 18210, 18210, 18250, 18250, 18250,
+    18286, 18286, 18286, 18322, 18322, 18322, 18342, 18342, 18342, 18381, 18381, 18381, 18391, 18391, 18391, 18425, 18425, 18425, 18457, 18457, 18457, 18487, 18487, 18487,
+    18517, 18517, 18517, 18546, 18546, 18546, 18570, 18570, 18570, 18595, 18595, 18595, 18619, 18619, 18619, 18671, 18671, 18671, 18707, 18707, 18707, 18755, 18755, 18755,
+    18800, 18800, 18800, 18835, 18835, 18835, 18867, 18867, 18867, 18899, 18899, 18899, 18942, 18942, 18942, 18971, 18971, 18971, 19005, 19005, 19005, 19038, 19038, 19038,
+    19051, 19051, 19051, 19093, 19093, 19093, 19144, 19144, 19144, 19174, 19174, 19174, 19182, 19182, 19182, 19228, 19228, 19228, 19258, 19258, 19258, 19295, 19295, 19295,
+    19374, 19374, 19374, 19423, 19423, 19423, 19492, 19492, 19492, 19535, 19535, 19535, 19578, 19578, 19578, 19605, 19605, 19605, 19631, 19631, 19631, 19665, 19665, 19665,
+    19699, 19699, 19699, 19746, 19746, 19746, 19780, 19780, 19780, 19812, 19812, 19812, 19839, 19839, 19839, 19871, 19871, 19871, 19890, 19890, 19890, 19899, 19899, 19899,
+    19941, 19941, 19941, 19947, 19947, 19947, 19995, 19995, 19995, 20037, 20037, 20037, 20092, 20092, 20092, 20151, 20151, 20151, 20185, 20185, 20185, 20236, 20236, 20236,
+    20290, 20290, 20290, 20347, 20347, 20347, 20408, 20408, 20408, 20454, 20454, 20454, 20478, 20478, 20478, 20542, 20542, 20542, 20580, 20580, 20580, 20596, 20596, 20596,
+    20620, 20620, 20620, 20668, 20668, 20668, 20727, 20727, 20727, 20761, 20761, 20761, 20793, 20793, 20793, 20827, 20827, 20827, 20861, 20861, 20861, 20889, 20889, 20889,
+    20917, 20917, 20917, 20926, 20926, 20926, 20948, 20948, 20948, 20991, 20991, 20991, 21018, 21018, 21018, 21059, 21059, 21059, 21067, 21067, 21067, 21111, 21111, 21111,
+    21127, 21127, 21127, 21161, 21161, 21161, 21202, 21202, 21202, 21219, 21219, 21219, 21251, 21251, 21251, 21276, 21276, 21276, 21304, 21304, 21304, 21335, 21335, 21335,
+    21342, 21342, 21342, 21404, 21404, 21404, 21414, 21414, 21414, 21422, 21422, 21422, 21444, 21444, 21444, 21473, 21473, 21473, 5457, 5457, 5457, 21518, 21518, 21518,
+    21540, 21540, 21540, 21568, 21568, 21568, 21582, 21582, 21582, 21607, 21607, 21607, 21641, 21641, 21641, 21682, 21682, 21682, 21703, 21703, 21703, 21750, 21750, 21750,
+    21788, 21788, 21788, 21831, 21831, 21831, 21860, 21860, 21860, 21880, 21880, 21880, 21897, 21897, 21897, 21915, 21915, 21915, 21935, 21935, 21935, 21956, 21956, 21956,
+    21992, 21992, 21992, 22014, 22014, 22014, 22056, 22056, 22056, 22098, 22098, 22098, 22133, 22133, 22133, 22169, 22169, 22169, 22200, 22200, 22200, 22215, 22215, 22215,
+    22260, 22260, 22260, 22279, 22279, 22279, 22301, 22301, 22301, 22323, 22323, 22323, 22336, 22336, 22336, 22381, 22381, 22381, 22431, 22431, 22431, 22483, 22483, 22483,
+    22521, 22521, 22521, 22557, 22557, 22557, 22594, 22594, 22594, 22630, 22630, 22630, 22680, 22680, 22680, 22733, 22733, 22733, 22764, 22764, 22764, 22774, 22774, 22774,
+    22805, 22805, 22805, 22814, 22814, 22814, 22834, 22834, 22834, 22873, 22873, 22873, 22909, 22909, 22909, 22936, 22936, 22936, 22985, 22985, 22985, 22996, 22996, 22996,
+    23022, 23022, 23022, 23084, 23084, 23084, 23127, 23127, 23127, 23164, 23164, 23164, 23217, 23217, 23217, 23259, 23259, 23259, 23303, 23303, 23303, 23336, 23336, 23336,
+    23369, 23369, 23369, 23405, 23405, 23405, 23443, 23443, 23443, 23510, 23510, 23510, 23574, 23574, 23574, 23646, 23646, 23646, 23712, 23712, 23712, 23733, 23733, 23733,
+    23753, 23753, 23753, 23762, 23762, 23762, 23789, 23789, 23789, 23816, 23816, 23816, 23876, 23876, 23876, 23927, 23927, 23927, 23978, 23978, 23978, 23998, 23998, 23998,
+    24021, 24021, 24021, 24066, 24066, 24066, 24111, 24111, 24111, 24151, 24151, 24151, 24191, 24191, 24191, 24209, 24209, 24209, 24228, 24228, 24228, 24241, 24241, 24241,
+    24253, 24253, 24253, 24294, 24294, 24294, 24321, 24321, 24321, 24350, 24350, 24350, 24387, 24387, 24387, 24434, 24434, 24434, 24475, 24475, 24475, 24509, 24509, 24509,
+    24559, 24559, 24559, 24592, 24592, 24592, 24625, 24625, 24625, 24651, 24651, 24651, 24671, 24671, 24671, 24716, 24716, 24716, 24747, 24747, 24747, 24793, 24793, 24793,
+    24825, 24825, 24825, 24859, 24859, 24859, 24890, 24890, 24890, 24923, 24923, 24923, 24954, 24954, 24954, 24999, 24999, 24999, 25038, 25038, 25038, 25081, 25081, 25081,
+    25092, 25092, 25092, 25143, 25143, 25143, 2615, 2615, 2615, 25179, 25179, 25179, 25205, 25205, 25205, 25228, 25228, 25228, 25267, 25267, 25267, 25316, 25316, 25316,
+    25360, 25360, 25360, 25381, 25381, 25381, 25420, 25420, 25420, 25453, 25453, 25453, 25487, 25487, 25487, 25517, 25517, 25517, 25528, 25528, 25528, 25537, 25537, 25537,
+    25567, 25567, 25567, 25580, 25580, 25580, 25621, 25621, 25621, 25665, 25665, 25665, 25702, 25702, 25702, 25749, 25749, 25749, 25813, 25813, 25813, 25843, 25843, 25843,
+    25875, 25875, 25875, 25895, 25895, 25895, 25937, 25937, 25937, 25986, 25986, 25986, 26019, 26019, 26019, 26028, 26028, 26028, 26061, 26061, 26061, 26094, 26094, 26094,
+    26125, 26125, 26125, 26158, 26158, 26158, 26194, 26194, 26194, 26232, 26232, 26232, 26263, 26263, 26263, 26282, 26282, 26282, 26306, 26306, 26306, 26331, 26331, 26331,
+    26370, 26370, 26370, 26391, 26391, 26391, 26418, 26418, 26418, 26461, 26461, 26461, 26493, 26493, 26493, 26519, 26519, 26519, 5859, 5859, 5859, 26539, 26539, 26539,
+    26576, 26576, 26576, 1260, 1260, 1260, 26595, 26595, 26595, 26611, 26611, 26611, 26625, 26625, 26625, 26644, 26644, 26644, 26661, 26661, 26661, 26702, 26702, 26702,
+    26735, 26735, 26735, 26778, 26778, 26778, 26834, 26834, 26834, 5901, 5901, 5901, 26877, 26877, 26877, 26920, 26920, 26920, 26959, 26959, 26959, 26991, 26991, 26991,
+    27001, 27001, 27001, 27025, 27025, 27025, 27040, 27040, 27040, 27055, 27055, 27055, 5469, 5469, 5469, 27079, 27079, 27079, 27091, 27091, 27091, 27103, 27103, 27103,
+    27109, 27109, 27109, 6899, 6899, 6899, 27114, 27114, 27114, 27123, 27123, 27123, 27163, 27163, 27163, 27174, 27174, 27174, 27190, 27190, 27190, 27196, 27196, 27196,
+    27201, 27201, 27201, 27206, 27206, 27206, 27216, 27216, 27216, 27227, 27227, 27227, 27235, 27235, 27235, 27249, 27249, 27249, 27261, 27261, 27261, 27281, 27281, 27281,
+    27290, 27290, 27290, 27301, 27301, 27301, 27326, 27326, 27326, 27351, 27351, 27351, 27362, 27362, 27362, 27371, 27371, 27371, 4099, 4099, 4099, 27381, 27381, 27381,
+    4190, 4190, 4190, 27387, 27387, 27387, 27403, 27403, 27403, 27418, 27418, 27418, 27429, 27456, 27456, 27473, 27473, 27473, 27482, 27482, 27482, 27502, 27502, 27502,
+    27548, 27548, 27548, 27558, 27558, 27558, 27566, 27566, 27566, 27580, 27580, 27580, 27607, 27607, 27607, 27632, 27632, 27632, 27671, 27671, 27671, 27697, 27697, 27697,
+    27704, 27704, 27704, 27709, 27709, 27709, 27718, 27718, 27718, 27729, 27729, 27729, 27736, 27736, 27736, 27746, 27746, 27746, 27756, 27772, 27772, 27780, 27798, 27798,
+    27808, 27825, 27825, 27834, 27834, 27834, 27842, 27842, 27842, 27853, 27853, 27853, 27870, 27870, 27870, 27902, 27902, 27902, 27921, 27921, 27921, 27946, 27946, 27946,
+    27953, 27953, 27953, 27957, 27957, 27957, 27960, 27960, 27960, 27969, 27969, 27969, 27983, 27983, 27983, 27989, 27989, 27989, 28009, 28009, 28009, 28028, 28028, 28028,
+    28055, 28055, 28055, 28074, 28074, 28074, 28092, 28092, 28092, 28096, 28096, 28096, 28100, 28100, 28100, 28115, 28115, 28115, 28131, 28131, 28131, 28150, 28150, 28150,
+    28171, 28171, 28171, 28176, 28176, 28176, 28190, 28190, 28190, 28204, 28204, 28204, 28213, 28213, 28213, 28223, 28223, 28223, 28240, 28240, 28240, 28256, 28256, 28256,
+    28265, 28265, 28265, 28283, 28283, 28283, 28292, 28292, 28292, 28309, 28309, 28309, 28323, 28323, 28323, 28347, 28347, 28347, 28362, 28362, 28362, 26019, 26019, 26019,
+    28370, 28370, 28370, 28377, 28377, 28377, 28422, 28422, 28422, 28435, 28435, 28435, 28454, 28454, 28454, 28475, 28475, 28475, 28498, 28498, 28498, 3867, 3867, 3867,
+    28521, 28521, 28521, 28537, 28537, 28537, 28548, 28548, 28548, 28563, 28563, 28563, 28588, 28588, 28588, 28617, 28617, 28617, 28648, 28648, 28648, 28686, 28686, 28686,
+    28711, 28711, 28711, 28729, 28729, 28729, 28738, 28738, 28738, 28767, 28767, 28767, 28796, 28796, 28796, 1361, 1361, 1361, 28814, 28814, 28814, 28824, 28824, 28824,
+    28838, 28838, 28838, 28852, 28852, 28852, 28875, 28875, 28875, 12389, 12389, 12389, 28892, 28892, 28892, 28905, 28905, 28905, 28917, 28917, 28917, 28922, 28922, 28922,
+    28944, 28944, 28944, 28966, 28966, 28966, 28991, 28991, 28991, 29001, 29001, 29001, 29015, 29015, 29015, 29041, 29041, 29041, 29065, 29065, 29065, 29084, 29084, 29084,
+    29093, 29093, 29093, 29115, 29115, 29115, 29135, 29135, 29135, 3946, 3946, 3946, 29145, 29145, 29145, 29173, 29173, 29173, 29199, 29199, 29199, 29218, 29218, 29218,
+    29230, 29230, 29230, 29252, 29252, 29252, 29263, 29263, 29263, 29271, 29271, 29271, 29296, 29296, 29296, 29317, 29317, 29317, 29329, 29329, 29329, 29341, 29341, 29341,
+    29364, 29364, 29364, 1885, 1885, 1885, 29378, 29378, 29378, 29402, 29402, 29402, 29428, 29428, 29428, 29455, 29455, 29455, 29470, 29470, 29470, 29493, 29493, 29493,
+    29517, 29517, 29517, 29525, 29525, 29525, 29540, 29540, 29540, 29572, 29572, 29572, 29592, 29592, 29592, 29619, 29619, 29619, 29639, 29639, 29639, 29645, 29645, 29645,
+    29667, 29667, 29667, 29692, 29692, 29692, 29709, 29709, 29709, 29719, 29719, 29719, 25081, 25081, 25081, 29736, 29736, 29736, 4522, 4522, 4522, 29745, 29745, 29745,
+    27697, 27697, 27697, 29765, 29765, 29765, 29770, 29770, 29770, 29795, 29795, 29795, 29812, 29812, 29812, 29834, 29834, 29834, 29854, 29854, 29854, 29872, 29872, 29872,
+    29907, 29907, 29907, 29941, 29941, 29941, 29970, 29970, 29970, 29993, 29993, 29993, 30014, 30014, 30014, 30033, 30033, 30033, 30048, 30048, 30048, 30059, 30059, 30059,
+    30070, 30070, 30070, 30086, 30086, 30086, 30111, 30111, 30111, 30136, 30136, 30136, 30154, 30154, 30154, 30172, 30172, 30172, 30191, 30191, 30191, 30200, 30200, 30200,
+    30217, 30217, 30217, 30227, 30227, 30227, 30259, 30259, 30259, 30279, 30279, 30279, 30293, 30293, 30293, 30308, 30308, 30308, 30333, 30333, 30333, 30364, 30364, 30364,
+    30389, 30389, 30389, 30395, 30395, 30395, 30413, 30413, 30413, 30429, 30429, 30429, 30446, 30446, 30446, 30453, 30453, 30453, 30466, 30466, 30466, 30484, 30484, 30484,
+    30495, 30495, 30495, 30503, 30503, 30503, 30517, 30517, 30517, 30527, 30527, 30527, 30546, 30546, 30546, 30560, 30560, 30560, 1232, 1232, 1232, 30582, 30582, 30582,
+    30628, 30628, 30628, 30646, 30646, 30646, 30671, 30671, 30671, 30675, 30675, 30675, 30679, 30679, 30679, 30683, 30683, 30683, 30699, 30699, 30699, 30712, 30712, 30712,
+    30731, 30731, 30731, 30748, 30748, 30748, 30770, 30770, 30770, 30796, 30796, 30796, 30824, 30824, 30824, 30838, 30838, 30838, 30856, 30856, 30856, 30871, 30871, 30871,
+    30887, 30887, 30887, 30928, 30928, 30928, 30943, 30943, 30943, 30977, 30977, 30977, 31006, 31006, 31006, 31029, 31029, 31029, 31055, 31055, 31055, 31062, 31062, 31062,
+    31069, 31069, 31069, 31082, 31082, 31082, 31098, 31098, 31098, 31115, 31115, 31115, 31129, 31129, 31129, 31150, 31150, 31150, 31169, 31169, 31169, 31196, 31196, 31196,
+    31210, 31210, 31210, 31228, 31228, 31228, 31245, 31245, 31245, 31260, 31260, 31260, 31289, 31289, 31289, 31306, 31306, 31306, 31312, 31312, 31312, 14077, 14077, 14077,
+    14101, 14101, 14101, 31343, 31343, 31343, 31373, 31373, 31373, 31383, 31383, 31383, 31395, 31395, 31395, 31406, 31406, 31406, 31411, 31411, 31411, 31430, 31430, 31430,
+    31439, 31439, 31439, 31447, 31447, 31447, 31456, 31456, 31456, 31467, 31467, 31467, 31482, 31482, 31482, 31494, 31494, 31494, 31507, 31507, 31507, 31521, 31521, 31521,
+    31533, 31533, 31533, 31543, 31543, 31543, 31564, 31564, 31564, 31571, 31571, 31571, 31581, 31581, 31581, 31593, 31593, 31593, 31603, 31603, 31603, 31625, 31625, 31625,
+    31640, 31640, 31640, 31655, 31655, 31655, 31663, 31663, 31663, 31672, 31672, 31672, 31694, 31694, 31694, 31439, 31439, 31439, 31701, 31701, 31701, 6735, 6735, 6735,
+    31711, 31711, 31711, 31720, 31720, 31720, 31742, 31742, 31742, 31748, 31748, 31748, 31765, 31765, 31765, 31771, 31771, 31771, 31788, 31788, 31788, 31805, 31805, 31805,
+    31819, 31819, 31819, 31828, 31828, 31828, 31837, 31837, 31837, 31845, 31845, 31845, 31850, 31850, 31850, 31860, 31860, 31860, 31871, 31871, 31871, 31881, 31881, 31881,
+    31918, 31918, 31929, 31933, 31933, 31933, 31952, 31952, 31952, 31975, 31975, 31975, 31995, 31995, 31995, 32013, 32013, 32013, 32026, 32026, 32026, 32041, 32041, 32041,
+    32054, 32054, 32054, 32091, 32091, 32091, 32112, 32112, 32112, 32133, 32133, 32133, 32137, 32137, 32137, 32141, 32141, 32141, 1260, 1260, 1260, 32151, 32151, 32151,
+    32223, 32223, 32223, 32296, 32296, 32296, 32333, 32333, 32333, 32404, 32404, 32404, 32463, 32463, 32463, 32513, 32513, 32513, 32555, 32555, 32555, 32561, 32561, 32561,
+    32587, 32587, 32587, 32633, 32633, 32633, 32668, 32668, 32668, 32701, 32701, 32701, 32717, 32717, 32717, 32749, 32749, 32749, 32757, 32757, 32757, 32804, 32804, 32804,
+    32859, 32859, 32859, 32875, 32875, 32875, 32936, 32936, 32936, 32946, 32946, 32946, 32957, 32957, 32957, 32974, 32974, 32974, 32984, 32984, 32984, 32992, 32992, 32992,
+    32999, 32999, 32999, 33017, 33017, 33017, 33035, 33035, 33035,
+};
 #if defined(OPENOSC_I18N_PSEUDO)
 // Pseudo-localization: 67312 bytes of text.
 constexpr char Text_en_XA[] =
@@ -9036,6 +9825,7 @@ const Catalog Catalogs[] = {
     {"es", "Espa\303\261ol", Text_es, sizeof Text_es, Offsets_es, sizeof Offsets_es[0]},
     {"uk", "\320\243\320\272\321\200\320\260\321\227\320\275\321\201\321\214\320\272\320\260", Text_uk, sizeof Text_uk, Offsets_uk, sizeof Offsets_uk[0]},
     {"fr", "Fran\303\247ais", Text_fr, sizeof Text_fr, Offsets_fr, sizeof Offsets_fr[0]},
+    {"lt", "Lietuvi\305\263", Text_lt, sizeof Text_lt, Offsets_lt, sizeof Offsets_lt[0]},
 #if defined(OPENOSC_I18N_PSEUDO)
     {"en-XA", "Pseudo", Text_en_XA, sizeof Text_en_XA, Offsets_en_XA, sizeof Offsets_en_XA[0]},
 #endif
