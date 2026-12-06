@@ -5,7 +5,7 @@ on:
   pull_request:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -68,3 +68,13 @@ jobs:
           path: ${{ steps.packages.outputs.directory }}
           if-no-files-found: error
           retention-days: 14
+
+      - name: Publish packages as a fork pre-release
+        if: github.repository == 'VidmantasKa/OpenOSC' && github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="lt-$(cat VERSION)-${GITHUB_SHA::7}"
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
+            --title "OpenOSC $(cat VERSION) + Lithuanian (${GITHUB_SHA::7})" --notes "Fork build with the Lithuanian translation." \
+            "${{ steps.packages.outputs.directory }}"/assets/* "${{ steps.packages.outputs.directory }}/SHA256SUMS"
